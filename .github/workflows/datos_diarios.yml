@@ -1,0 +1,48 @@
+name: Agente Recolector
+
+on:
+  schedule:
+    - cron: "0 9 * * *"   # 3:00 AM hora CDMX, todos los dias
+  workflow_dispatch:       # boton para correrlo a mano
+
+permissions:
+  contents: write
+
+jobs:
+  datos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar librerias
+        run: pip install -r requirements.txt
+
+      - name: NFL
+        run: python scripts/nfl.py
+        continue-on-error: true
+
+      - name: NBA
+        run: python scripts/nba.py
+        continue-on-error: true
+        env:
+          BDL_API_KEY: ${{ secrets.BDL_API_KEY }}
+
+      - name: Futbol
+        run: python scripts/futbol.py
+        continue-on-error: true
+        env:
+          FOOTBALLDATA_KEY: ${{ secrets.FOOTBALLDATA_KEY }}
+
+      - name: Guardar datos en el repositorio
+        run: |
+          mkdir -p data
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --staged --quiet || git commit -m "Datos $(date -u +%F)"
+          git push
