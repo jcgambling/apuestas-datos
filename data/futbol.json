@@ -1,0 +1,7 @@
+{
+ "deporte": "Futbol",
+ "ligas": {},
+ "juegos": [],
+ "nota": "Modelo Poisson con fuerza de ataque/defensa casa-fuera suavizada. Sin ajustar por lesiones, rotaciones ni Champions entre semana (eso lo hace el Analista).",
+ "generado_utc": "2026-12-14T22:54:10Z"
+}
