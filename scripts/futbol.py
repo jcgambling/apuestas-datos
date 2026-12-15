@@ -9,7 +9,7 @@ import requests
 from comun import guardar, hora_cdmx, poisson_1x2
 
 BASE = "https://api.football-data.org/v4"
-H = {"X-Auth-Token": os.environ["FOOTBALLDATA_KEY"]}
+H = {"X-Auth-Token": os.environ["FOOTBALLDATA_KEY"].strip()}
 LIGAS = {
     "PL": "Premier League",
     "PD": "LaLiga",
