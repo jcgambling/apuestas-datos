@@ -599,7 +599,7 @@
    "estadio": "MetLife Stadium",
    "divisional": false,
    "linea_referencia_nflverse": {
-    "margen_local": 3.0,
+    "margen_local": 2.5,
     "total": 39.5,
     "nota": "margen_local positivo = local favorito por esos puntos"
    },
@@ -856,7 +856,7 @@
    "divisional": true,
    "linea_referencia_nflverse": {
     "margen_local": 1.5,
-    "total": 47.5,
+    "total": 48.5,
     "nota": "margen_local positivo = local favorito por esos puntos"
    },
    "h2h": [
@@ -1192,8 +1192,8 @@
    "estadio": "Allegiant Stadium",
    "divisional": true,
    "linea_referencia_nflverse": {
-    "margen_local": -6.0,
-    "total": 44.5,
+    "margen_local": -6.5,
+    "total": 45.5,
     "nota": "margen_local positivo = local favorito por esos puntos"
    },
    "h2h": [
@@ -2397,5 +2397,5 @@
    "margen_u4": -6.0
   }
  ],
- "generado_utc": "2026-12-14T22:50:49Z"
+ "generado_utc": "2026-12-15T00:56:26Z"
 }
