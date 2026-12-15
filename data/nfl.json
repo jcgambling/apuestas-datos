@@ -682,7 +682,7 @@
    "divisional": true,
    "linea_referencia_nflverse": {
     "margen_local": 2.5,
-    "total": 38.5,
+    "total": 39.5,
     "nota": "margen_local positivo = local favorito por esos puntos"
    },
    "h2h": [
@@ -769,7 +769,7 @@
    "divisional": true,
    "linea_referencia_nflverse": {
     "margen_local": 6.5,
-    "total": 43.5,
+    "total": 42.5,
     "nota": "margen_local positivo = local favorito por esos puntos"
    },
    "h2h": [
@@ -2397,5 +2397,5 @@
    "margen_u4": -6.0
   }
  ],
- "generado_utc": "2026-12-15T00:56:26Z"
+ "generado_utc": "2026-12-15T03:09:54Z"
 }
