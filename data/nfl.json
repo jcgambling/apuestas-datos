@@ -182,7 +182,7 @@
    "estadio": "Highmark Stadium",
    "divisional": false,
    "linea_referencia_nflverse": {
-    "margen_local": 2.5,
+    "margen_local": 3.0,
     "total": 56.5,
     "nota": "margen_local positivo = local favorito por esos puntos"
    },
@@ -600,7 +600,7 @@
    "divisional": true,
    "linea_referencia_nflverse": {
     "margen_local": 2.5,
-    "total": 38.5,
+    "total": 39.5,
     "nota": "margen_local positivo = local favorito por esos puntos"
    },
    "h2h": [
@@ -773,7 +773,7 @@
    "estadio": "Nissan Stadium",
    "divisional": true,
    "linea_referencia_nflverse": {
-    "margen_local": 1.5,
+    "margen_local": -1.5,
     "total": 48.5,
     "nota": "margen_local positivo = local favorito por esos puntos"
    },
@@ -1110,7 +1110,7 @@
    "estadio": "Allegiant Stadium",
    "divisional": true,
    "linea_referencia_nflverse": {
-    "margen_local": -6.5,
+    "margen_local": -7.0,
     "total": 45.5,
     "nota": "margen_local positivo = local favorito por esos puntos"
    },
@@ -1198,7 +1198,7 @@
    "divisional": true,
    "linea_referencia_nflverse": {
     "margen_local": 4.5,
-    "total": 45.5,
+    "total": 44.5,
     "nota": "margen_local positivo = local favorito por esos puntos"
    },
    "h2h": [
@@ -1285,7 +1285,7 @@
    "divisional": false,
    "linea_referencia_nflverse": {
     "margen_local": 10.5,
-    "total": 38.5,
+    "total": 37.5,
     "nota": "margen_local positivo = local favorito por esos puntos"
    },
    "h2h": [
@@ -1350,6 +1350,88 @@
     "pf_juego": 24.4615,
     "pc_juego": 16.6154,
     "margen_u4": 5.25
+   }
+  },
+  {
+   "id": "2026_16_HOU_PHI",
+   "semana": 16,
+   "visita": "HOU",
+   "local": "PHI",
+   "hora_cdmx": "2026-12-24 19:15",
+   "descanso_visita": 4,
+   "descanso_local": 5,
+   "qb_visita": null,
+   "qb_local": null,
+   "techo": "outdoors",
+   "estadio": "Lincoln Financial Field",
+   "divisional": false,
+   "linea_referencia_nflverse": {
+    "margen_local": -6.5,
+    "total": 41.5,
+    "nota": "margen_local positivo = local favorito por esos puntos"
+   },
+   "h2h": [
+    "2022-11-03: PHI 29 @ HOU 17"
+   ],
+   "equipo_visita": {
+    "equipo": "HOU",
+    "of_epa": 0.0404,
+    "of_success": 0.4227,
+    "of_epa_pase": 0.1085,
+    "of_epa_carrera": -0.0666,
+    "of_jugadas": 828,
+    "def_epa": 0.0069,
+    "def_success": 0.4164,
+    "def_epa_pase": 0.0097,
+    "def_epa_carrera": 0.0031,
+    "def_jugadas": 795,
+    "of_u4_epa": 0.0192,
+    "of_u4_success": 0.4203,
+    "of_u4_epa_pase": 0.0895,
+    "of_u4_epa_carrera": -0.0918,
+    "of_u4_jugadas": 276,
+    "def_u4_epa": 0.0012,
+    "def_u4_success": 0.3963,
+    "def_u4_epa_pase": -0.0343,
+    "def_u4_epa_carrera": 0.0357,
+    "def_u4_jugadas": 217,
+    "epa_neto": 0.0335,
+    "epa_neto_u4": 0.018,
+    "record": "5-8",
+    "pj": 13,
+    "pf_juego": 24.1538,
+    "pc_juego": 21.5385,
+    "margen_u4": 5.0
+   },
+   "equipo_local": {
+    "equipo": "PHI",
+    "of_epa": -0.0987,
+    "of_success": 0.3723,
+    "of_epa_pase": -0.1219,
+    "of_epa_carrera": -0.0627,
+    "of_jugadas": 744,
+    "def_epa": 0.0753,
+    "def_success": 0.4466,
+    "def_epa_pase": 0.0923,
+    "def_epa_carrera": 0.0563,
+    "def_jugadas": 871,
+    "of_u4_epa": -0.0831,
+    "of_u4_success": 0.405,
+    "of_u4_epa_pase": -0.0956,
+    "of_u4_epa_carrera": -0.0639,
+    "of_u4_jugadas": 200,
+    "def_u4_epa": 0.0646,
+    "def_u4_success": 0.452,
+    "def_u4_epa_pase": 0.0683,
+    "def_u4_epa_carrera": 0.0609,
+    "def_u4_jugadas": 281,
+    "epa_neto": -0.1741,
+    "epa_neto_u4": -0.1477,
+    "record": "4-9",
+    "pj": 13,
+    "pf_juego": 18.7692,
+    "pc_juego": 26.2308,
+    "margen_u4": -6.0
    }
   }
  ],
@@ -2315,5 +2397,5 @@
    "margen_u4": -6.0
   }
  ],
- "generado_utc": "2026-12-16T04:09:41Z"
+ "generado_utc": "2026-12-16T19:19:30Z"
 }
