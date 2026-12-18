@@ -2559,8 +2559,336 @@
     "gc_juego": 1.2941,
     "forma_ult5": "GGPPE"
    }
+  },
+  {
+   "id": 560699,
+   "liga": "Premier League",
+   "jornada": 16,
+   "fase": "REGULAR_SEASON",
+   "hora_cdmx": "2026-12-20 10:30",
+   "local": "Arsenal FC",
+   "visita": "Manchester United FC",
+   "goles_esperados": {
+    "local": 2.331,
+    "visita": 0.7064
+   },
+   "probabilidades_modelo": {
+    "local": 0.7384,
+    "empate": 0.166,
+    "visita": 0.0956,
+    "over_2.5": 0.5851,
+    "under_2.5": 0.4149
+   },
+   "h2h_temporada": [],
+   "equipo_local": {
+    "pj": 15,
+    "ataque_casa": 1.275,
+    "defensa_casa": 0.7527,
+    "ataque_fuera": 0.9429,
+    "defensa_fuera": 0.7313,
+    "gf_juego": 1.6667,
+    "gc_juego": 0.8,
+    "forma_ult5": "EEEEG"
+   },
+   "equipo_visita": {
+    "pj": 15,
+    "ataque_casa": 1.1141,
+    "defensa_casa": 1.4919,
+    "ataque_fuera": 0.7568,
+    "defensa_fuera": 1.177,
+    "gf_juego": 1.2667,
+    "gc_juego": 2.1333,
+    "forma_ult5": "PPPGP"
+   }
+  },
+  {
+   "id": 565900,
+   "liga": "Bundesliga",
+   "jornada": 14,
+   "fase": "REGULAR_SEASON",
+   "hora_cdmx": "2026-12-20 10:30",
+   "local": "1. FC Union Berlin",
+   "visita": "TSG 1899 Hoffenheim",
+   "goles_esperados": {
+    "local": 1.434,
+    "visita": 1.4748
+   },
+   "probabilidades_modelo": {
+    "local": 0.3673,
+    "empate": 0.2473,
+    "visita": 0.3855,
+    "over_2.5": 0.5561,
+    "under_2.5": 0.4439
+   },
+   "h2h_temporada": [],
+   "equipo_local": {
+    "pj": 13,
+    "ataque_casa": 0.7377,
+    "defensa_casa": 1.239,
+    "ataque_fuera": 0.6468,
+    "defensa_fuera": 1.2424,
+    "gf_juego": 0.8462,
+    "gc_juego": 2.4615,
+    "forma_ult5": "PPPPP"
+   },
+   "equipo_visita": {
+    "pj": 13,
+    "ataque_casa": 0.9784,
+    "defensa_casa": 1.1802,
+    "ataque_fuera": 0.839,
+    "defensa_fuera": 0.936,
+    "gf_juego": 1.5385,
+    "gc_juego": 1.8462,
+    "forma_ult5": "GPPEG"
+   }
+  },
+  {
+   "id": 558485,
+   "liga": "Serie A",
+   "jornada": 16,
+   "fase": "REGULAR_SEASON",
+   "hora_cdmx": "2026-12-20 11:00",
+   "local": "Genoa CFC",
+   "visita": "Udinese Calcio",
+   "goles_esperados": {
+    "local": 1.7117,
+    "visita": 1.3959
+   },
+   "probabilidades_modelo": {
+    "local": 0.4506,
+    "empate": 0.2351,
+    "visita": 0.3144,
+    "over_2.5": 0.6005,
+    "under_2.5": 0.3995
+   },
+   "h2h_temporada": [],
+   "equipo_local": {
+    "pj": 15,
+    "ataque_casa": 0.8407,
+    "defensa_casa": 1.0535,
+    "ataque_fuera": 0.7186,
+    "defensa_fuera": 1.059,
+    "gf_juego": 1.0,
+    "gc_juego": 1.6667,
+    "forma_ult5": "PGPEP"
+   },
+   "equipo_visita": {
+    "pj": 15,
+    "ataque_casa": 0.7039,
+    "defensa_casa": 1.3322,
+    "ataque_fuera": 0.9601,
+    "defensa_fuera": 1.2072,
+    "gf_juego": 1.0667,
+    "gc_juego": 2.2,
+    "forma_ult5": "PEGPP"
+   }
+  },
+  {
+   "id": 564789,
+   "liga": "LaLiga",
+   "jornada": 17,
+   "fase": "REGULAR_SEASON",
+   "hora_cdmx": "2026-12-20 11:30",
+   "local": "Getafe CF",
+   "visita": "Levante UD",
+   "goles_esperados": {
+    "local": 1.123,
+    "visita": 0.7913
+   },
+   "probabilidades_modelo": {
+    "local": 0.4326,
+    "empate": 0.3106,
+    "visita": 0.2567,
+    "over_2.5": 0.3002,
+    "under_2.5": 0.6998
+   },
+   "h2h_temporada": [],
+   "equipo_local": {
+    "pj": 16,
+    "ataque_casa": 0.7637,
+    "defensa_casa": 0.9218,
+    "ataque_fuera": 0.3846,
+    "defensa_fuera": 1.1427,
+    "gf_juego": 0.5,
+    "gc_juego": 1.625,
+    "forma_ult5": "PPEPP"
+   },
+   "equipo_visita": {
+    "pj": 16,
+    "ataque_casa": 1.2375,
+    "defensa_casa": 1.4052,
+    "ataque_fuera": 0.5995,
+    "defensa_fuera": 0.9058,
+    "gf_juego": 1.375,
+    "gc_juego": 1.875,
+    "forma_ult5": "EEPPE"
+   }
+  },
+  {
+   "id": 564790,
+   "liga": "LaLiga",
+   "jornada": 17,
+   "fase": "REGULAR_SEASON",
+   "hora_cdmx": "2026-12-20 11:30",
+   "local": "Deportivo Alavés",
+   "visita": "Elche CF",
+   "goles_esperados": {
+    "local": 1.5047,
+    "visita": 1.2126
+   },
+   "probabilidades_modelo": {
+    "local": 0.4398,
+    "empate": 0.2541,
+    "visita": 0.3061,
+    "over_2.5": 0.5106,
+    "under_2.5": 0.4894
+   },
+   "h2h_temporada": [],
+   "equipo_local": {
+    "pj": 16,
+    "ataque_casa": 1.1427,
+    "defensa_casa": 0.868,
+    "ataque_fuera": 0.868,
+    "defensa_fuera": 1.0953,
+    "gf_juego": 1.5625,
+    "gc_juego": 1.5,
+    "forma_ult5": "EGGEE"
+   },
+   "equipo_visita": {
+    "pj": 16,
+    "ataque_casa": 0.6689,
+    "defensa_casa": 1.2977,
+    "ataque_fuera": 0.9755,
+    "defensa_fuera": 0.8111,
+    "gf_juego": 1.0625,
+    "gc_juego": 1.625,
+    "forma_ult5": "PEPPE"
+   }
+  },
+  {
+   "id": 565893,
+   "liga": "Bundesliga",
+   "jornada": 14,
+   "fase": "REGULAR_SEASON",
+   "hora_cdmx": "2026-12-20 12:30",
+   "local": "FC Schalke 04",
+   "visita": "Borussia Mönchengladbach",
+   "goles_esperados": {
+    "local": 1.1888,
+    "visita": 0.9534
+   },
+   "probabilidades_modelo": {
+    "local": 0.4131,
+    "empate": 0.2933,
+    "visita": 0.2936,
+    "over_2.5": 0.3617,
+    "under_2.5": 0.6383
+   },
+   "h2h_temporada": [],
+   "equipo_local": {
+    "pj": 13,
+    "ataque_casa": 0.4545,
+    "defensa_casa": 0.7108,
+    "ataque_fuera": 0.9453,
+    "defensa_fuera": 1.0988,
+    "gf_juego": 0.6923,
+    "gc_juego": 1.6154,
+    "forma_ult5": "PEPPG"
+   },
+   "equipo_visita": {
+    "pj": 13,
+    "ataque_casa": 0.8485,
+    "defensa_casa": 1.2875,
+    "ataque_fuera": 0.9453,
+    "defensa_fuera": 1.2593,
+    "gf_juego": 1.3846,
+    "gc_juego": 2.6154,
+    "forma_ult5": "PPEPE"
+   }
+  },
+  {
+   "id": 558483,
+   "liga": "Serie A",
+   "jornada": 16,
+   "fase": "REGULAR_SEASON",
+   "hora_cdmx": "2026-12-20 13:45",
+   "local": "Atalanta BC",
+   "visita": "SSC Napoli",
+   "goles_esperados": {
+    "local": 1.6509,
+    "visita": 1.6175
+   },
+   "probabilidades_modelo": {
+    "local": 0.3913,
+    "empate": 0.2315,
+    "visita": 0.3772,
+    "over_2.5": 0.6342,
+    "under_2.5": 0.3658
+   },
+   "h2h_temporada": [],
+   "equipo_local": {
+    "pj": 15,
+    "ataque_casa": 1.2055,
+    "defensa_casa": 1.2207,
+    "ataque_fuera": 1.0205,
+    "defensa_fuera": 1.0096,
+    "gf_juego": 1.8667,
+    "gc_juego": 1.8,
+    "forma_ult5": "GEGEG"
+   },
+   "equipo_visita": {
+    "pj": 15,
+    "ataque_casa": 0.8863,
+    "defensa_casa": 0.8305,
+    "ataque_fuera": 0.9601,
+    "defensa_fuera": 0.8119,
+    "gf_juego": 1.3333,
+    "gc_juego": 1.0667,
+    "forma_ult5": "EGEPE"
+   }
+  },
+  {
+   "id": 564796,
+   "liga": "LaLiga",
+   "jornada": 17,
+   "fase": "REGULAR_SEASON",
+   "hora_cdmx": "2026-12-20 14:00",
+   "local": "RC Deportivo La Coruña",
+   "visita": "Real Madrid CF",
+   "goles_esperados": {
+    "local": 0.9883,
+    "visita": 1.9231
+   },
+   "probabilidades_modelo": {
+    "local": 0.1894,
+    "empate": 0.2186,
+    "visita": 0.592,
+    "over_2.5": 0.5567,
+    "under_2.5": 0.4433
+   },
+   "h2h_temporada": [],
+   "equipo_local": {
+    "pj": 16,
+    "ataque_casa": 0.8584,
+    "defensa_casa": 1.0292,
+    "ataque_fuera": 0.9218,
+    "defensa_fuera": 0.9532,
+    "gf_juego": 1.25,
+    "gc_juego": 1.5,
+    "forma_ult5": "EPPGE"
+   },
+   "equipo_visita": {
+    "pj": 17,
+    "ataque_casa": 1.5692,
+    "defensa_casa": 0.7069,
+    "ataque_fuera": 1.3048,
+    "defensa_fuera": 0.7091,
+    "gf_juego": 2.5882,
+    "gc_juego": 0.8235,
+    "forma_ult5": "GPGEG"
+   }
   }
  ],
  "nota": "Modelo Poisson con fuerza de ataque/defensa casa-fuera suavizada. Sin ajustar por lesiones, rotaciones ni Champions entre semana (eso lo hace el Analista).",
- "generado_utc": "2026-12-17T15:42:51Z"
+ "generado_utc": "2026-12-18T15:41:28Z"
 }
