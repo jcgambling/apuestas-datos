@@ -101,7 +101,7 @@
    "divisional": true,
    "linea_referencia_nflverse": {
     "margen_local": 3.5,
-    "total": 49.5,
+    "total": 48.5,
     "nota": "margen_local positivo = local favorito por esos puntos"
    },
    "h2h": [
@@ -353,7 +353,7 @@
    "descanso_visita": 7,
    "descanso_local": 7,
    "qb_visita": "Baker Mayfield",
-   "qb_local": "Andy Dalton",
+   "qb_local": "Daniel Jones",
    "techo": null,
    "estadio": "Mercedes-Benz Stadium",
    "divisional": true,
@@ -446,7 +446,7 @@
    "divisional": true,
    "linea_referencia_nflverse": {
     "margen_local": 3.0,
-    "total": 41.5,
+    "total": 40.5,
     "nota": "margen_local positivo = local favorito por esos puntos"
    },
    "h2h": [
@@ -1117,7 +1117,7 @@
    "divisional": false,
    "linea_referencia_nflverse": {
     "margen_local": -3.0,
-    "total": 47.5,
+    "total": 46.5,
     "nota": "margen_local positivo = local favorito por esos puntos"
    },
    "h2h": [
@@ -1282,8 +1282,8 @@
    "estadio": "Ford Field",
    "divisional": false,
    "linea_referencia_nflverse": {
-    "margen_local": 6.0,
-    "total": 49.5,
+    "margen_local": 5.5,
+    "total": 50.5,
     "nota": "margen_local positivo = local favorito por esos puntos"
    },
    "h2h": [
@@ -1349,6 +1349,93 @@
     "pf_juego": 28.6429,
     "pc_juego": 22.7857,
     "margen_u4": 3.5
+   }
+  },
+  {
+   "id": "2026_17_BAL_CIN",
+   "semana": 17,
+   "visita": "BAL",
+   "local": "CIN",
+   "hora_cdmx": "2026-12-31 19:15",
+   "descanso_visita": 4,
+   "descanso_local": 4,
+   "qb_visita": "Jacoby Brissett",
+   "qb_local": "Joe Burrow",
+   "techo": "outdoors",
+   "estadio": "Paycor Stadium",
+   "divisional": true,
+   "linea_referencia_nflverse": {
+    "margen_local": 7.0,
+    "total": 50.5,
+    "nota": "margen_local positivo = local favorito por esos puntos"
+   },
+   "h2h": [
+    "2026-10-25: CIN 35 @ BAL 13",
+    "2025-12-14: BAL 24 @ CIN 0",
+    "2025-11-27: CIN 32 @ BAL 14",
+    "2024-11-07: CIN 34 @ BAL 35",
+    "2024-10-06: BAL 41 @ CIN 38",
+    "2023-11-16: CIN 20 @ BAL 34"
+   ],
+   "equipo_visita": {
+    "equipo": "BAL",
+    "of_epa": -0.0108,
+    "of_success": 0.4401,
+    "of_epa_pase": -0.0078,
+    "of_epa_carrera": -0.0144,
+    "of_jugadas": 827,
+    "def_epa": 0.0198,
+    "def_success": 0.4472,
+    "def_epa_pase": 0.0535,
+    "def_epa_carrera": -0.0235,
+    "def_jugadas": 899,
+    "of_u4_epa": -0.0569,
+    "of_u4_success": 0.3815,
+    "of_u4_epa_pase": -0.0586,
+    "of_u4_epa_carrera": -0.0549,
+    "of_u4_jugadas": 173,
+    "def_u4_epa": -0.0028,
+    "def_u4_success": 0.4267,
+    "def_u4_epa_pase": 0.0355,
+    "def_u4_epa_carrera": -0.0724,
+    "def_u4_jugadas": 225,
+    "epa_neto": -0.0306,
+    "epa_neto_u4": -0.0541,
+    "record": "4-9-1",
+    "pj": 14,
+    "pf_juego": 22.1429,
+    "pc_juego": 26.1429,
+    "margen_u4": -1.5
+   },
+   "equipo_local": {
+    "equipo": "CIN",
+    "of_epa": 0.0965,
+    "of_success": 0.4888,
+    "of_epa_pase": 0.1688,
+    "of_epa_carrera": -0.0331,
+    "of_jugadas": 849,
+    "def_epa": 0.0346,
+    "def_success": 0.4504,
+    "def_epa_pase": 0.0305,
+    "def_epa_carrera": 0.0404,
+    "def_jugadas": 857,
+    "of_u4_epa": -0.0316,
+    "of_u4_success": 0.435,
+    "of_u4_epa_pase": -0.0312,
+    "of_u4_epa_carrera": -0.0322,
+    "of_u4_jugadas": 246,
+    "def_u4_epa": 0.0817,
+    "def_u4_success": 0.4245,
+    "def_u4_epa_pase": 0.1382,
+    "def_u4_epa_carrera": 0.0135,
+    "def_u4_jugadas": 245,
+    "epa_neto": 0.0619,
+    "epa_neto_u4": -0.1133,
+    "record": "9-5",
+    "pj": 14,
+    "pf_juego": 26.9286,
+    "pc_juego": 22.5714,
+    "margen_u4": -5.5
    }
   }
  ],
@@ -2314,5 +2401,5 @@
    "margen_u4": -17.25
   }
  ],
- "generado_utc": "2026-12-22T16:30:33Z"
+ "generado_utc": "2026-12-23T16:21:03Z"
 }
