@@ -18,8 +18,8 @@
    "estadio": "Lincoln Financial Field",
    "divisional": false,
    "linea_referencia_nflverse": {
-    "margen_local": -7.0,
-    "total": 36.5,
+    "margen_local": -6.5,
+    "total": 35.5,
     "nota": "margen_local positivo = local favorito por esos puntos"
    },
    "h2h": [
@@ -272,7 +272,7 @@
    "divisional": true,
    "linea_referencia_nflverse": {
     "margen_local": 3.5,
-    "total": 40.5,
+    "total": 39.5,
     "nota": "margen_local positivo = local favorito por esos puntos"
    },
    "h2h": [
@@ -446,7 +446,7 @@
    "divisional": true,
    "linea_referencia_nflverse": {
     "margen_local": 3.0,
-    "total": 40.5,
+    "total": 41.5,
     "nota": "margen_local positivo = local favorito por esos puntos"
    },
    "h2h": [
@@ -532,7 +532,7 @@
    "estadio": "Lucas Oil Stadium",
    "divisional": false,
    "linea_referencia_nflverse": {
-    "margen_local": -7.0,
+    "margen_local": -7.5,
     "total": 53.5,
     "nota": "margen_local positivo = local favorito por esos puntos"
    },
@@ -781,7 +781,7 @@
    "estadio": "Caesars Superdome",
    "divisional": false,
    "linea_referencia_nflverse": {
-    "margen_local": 6.0,
+    "margen_local": 6.5,
     "total": 44.5,
     "nota": "margen_local positivo = local favorito por esos puntos"
    },
@@ -864,8 +864,8 @@
    "estadio": "MetLife Stadium",
    "divisional": true,
    "linea_referencia_nflverse": {
-    "margen_local": 1.5,
-    "total": 40.5,
+    "margen_local": 3.0,
+    "total": 41.5,
     "nota": "margen_local positivo = local favorito por esos puntos"
    },
    "h2h": [
@@ -1033,7 +1033,7 @@
    "estadio": "Allegiant Stadium",
    "divisional": false,
    "linea_referencia_nflverse": {
-    "margen_local": 2.5,
+    "margen_local": 3.0,
     "total": 51.5,
     "nota": "margen_local positivo = local favorito por esos puntos"
    },
@@ -1117,7 +1117,7 @@
    "divisional": false,
    "linea_referencia_nflverse": {
     "margen_local": -3.0,
-    "total": 46.5,
+    "total": 47.5,
     "nota": "margen_local positivo = local favorito por esos puntos"
    },
    "h2h": [
@@ -1282,7 +1282,7 @@
    "estadio": "Ford Field",
    "divisional": false,
    "linea_referencia_nflverse": {
-    "margen_local": 5.5,
+    "margen_local": 6.0,
     "total": 50.5,
     "nota": "margen_local positivo = local favorito por esos puntos"
    },
@@ -2401,5 +2401,5 @@
    "margen_u4": -17.25
   }
  ],
- "generado_utc": "2026-12-23T16:21:03Z"
+ "generado_utc": "2026-12-24T16:11:11Z"
 }

@@ -1575,8 +1575,131 @@
     "gc_juego": 1.0625,
     "forma_ult5": "GEEGP"
    }
+  },
+  {
+   "id": 560710,
+   "liga": "Premier League",
+   "jornada": 17,
+   "fase": "REGULAR_SEASON",
+   "hora_cdmx": "2026-12-26 11:30",
+   "local": "Hull City AFC",
+   "visita": "Liverpool FC",
+   "goles_esperados": {
+    "local": 1.2836,
+    "visita": 1.0837
+   },
+   "probabilidades_modelo": {
+    "local": 0.4101,
+    "empate": 0.2771,
+    "visita": 0.3127,
+    "over_2.5": 0.4217,
+    "under_2.5": 0.5783
+   },
+   "h2h_temporada": [],
+   "equipo_local": {
+    "pj": 16,
+    "ataque_casa": 0.9684,
+    "defensa_casa": 0.7538,
+    "ataque_fuera": 1.0,
+    "defensa_fuera": 0.8711,
+    "gf_juego": 1.375,
+    "gc_juego": 1.0,
+    "forma_ult5": "GEGGP"
+   },
+   "equipo_visita": {
+    "pj": 16,
+    "ataque_casa": 0.8992,
+    "defensa_casa": 0.8143,
+    "ataque_fuera": 1.15,
+    "defensa_fuera": 0.8383,
+    "gf_juego": 1.4375,
+    "gc_juego": 1.0,
+    "forma_ult5": "EGPEG"
+   }
+  },
+  {
+   "id": 560707,
+   "liga": "Premier League",
+   "jornada": 17,
+   "fase": "REGULAR_SEASON",
+   "hora_cdmx": "2026-12-26 14:00",
+   "local": "Newcastle United FC",
+   "visita": "Manchester City FC",
+   "goles_esperados": {
+    "local": 1.2272,
+    "visita": 1.7029
+   },
+   "probabilidades_modelo": {
+    "local": 0.2759,
+    "empate": 0.2387,
+    "visita": 0.4854,
+    "over_2.5": 0.561,
+    "under_2.5": 0.439
+   },
+   "h2h_temporada": [],
+   "equipo_local": {
+    "pj": 16,
+    "ataque_casa": 0.8711,
+    "defensa_casa": 1.0615,
+    "ataque_fuera": 1.3077,
+    "defensa_fuera": 0.8711,
+    "gf_juego": 1.5625,
+    "gc_juego": 1.3125,
+    "forma_ult5": "GGPGG"
+   },
+   "equipo_visita": {
+    "pj": 16,
+    "ataque_casa": 1.2154,
+    "defensa_casa": 1.0429,
+    "ataque_fuera": 1.2833,
+    "defensa_fuera": 0.891,
+    "gf_juego": 2.0,
+    "gc_juego": 1.3125,
+    "forma_ult5": "EGEEG"
+   }
+  },
+  {
+   "id": 560706,
+   "liga": "Premier League",
+   "jornada": 17,
+   "fase": "REGULAR_SEASON",
+   "hora_cdmx": "2026-12-27 08:00",
+   "local": "Coventry City FC",
+   "visita": "Chelsea FC",
+   "goles_esperados": {
+    "local": 1.7678,
+    "visita": 2.0567
+   },
+   "probabilidades_modelo": {
+    "local": 0.3382,
+    "empate": 0.2102,
+    "visita": 0.4516,
+    "over_2.5": 0.735,
+    "under_2.5": 0.265
+   },
+   "h2h_temporada": [],
+   "equipo_local": {
+    "pj": 16,
+    "ataque_casa": 0.9684,
+    "defensa_casa": 1.4308,
+    "ataque_fuera": 0.6923,
+    "defensa_fuera": 1.2116,
+    "gf_juego": 1.0625,
+    "gc_juego": 2.125,
+    "forma_ult5": "PGPPE"
+   },
+   "equipo_visita": {
+    "pj": 16,
+    "ataque_casa": 1.2154,
+    "defensa_casa": 1.2143,
+    "ataque_fuera": 1.15,
+    "defensa_fuera": 1.1545,
+    "gf_juego": 1.875,
+    "gc_juego": 1.8125,
+    "forma_ult5": "PGGEP"
+   }
   }
  ],
  "nota": "Modelo Poisson con fuerza de ataque/defensa casa-fuera suavizada. Sin ajustar por lesiones, rotaciones ni Champions entre semana (eso lo hace el Analista).",
- "generado_utc": "2026-12-23T16:24:28Z"
+ "generado_utc": "2026-12-24T16:14:37Z"
 }
