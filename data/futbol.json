@@ -1698,8 +1698,90 @@
     "gc_juego": 1.8125,
     "forma_ult5": "PGGEP"
    }
+  },
+  {
+   "id": 560703,
+   "liga": "Premier League",
+   "jornada": 17,
+   "fase": "REGULAR_SEASON",
+   "hora_cdmx": "2026-12-27 10:30",
+   "local": "Manchester United FC",
+   "visita": "Nottingham Forest FC",
+   "goles_esperados": {
+    "local": 1.8566,
+    "visita": 1.7401
+   },
+   "probabilidades_modelo": {
+    "local": 0.414,
+    "empate": 0.2191,
+    "visita": 0.3669,
+    "over_2.5": 0.6967,
+    "under_2.5": 0.3033
+   },
+   "h2h_temporada": [],
+   "equipo_local": {
+    "pj": 16,
+    "ataque_casa": 1.1018,
+    "defensa_casa": 1.4833,
+    "ataque_fuera": 0.8143,
+    "defensa_fuera": 1.2154,
+    "gf_juego": 1.3125,
+    "gc_juego": 2.1875,
+    "forma_ult5": "PPGPP"
+   },
+   "equipo_visita": {
+    "pj": 16,
+    "ataque_casa": 0.7738,
+    "defensa_casa": 0.8154,
+    "ataque_fuera": 0.9385,
+    "defensa_fuera": 1.0657,
+    "gf_juego": 1.0625,
+    "gc_juego": 1.3125,
+    "forma_ult5": "GEEEG"
+   }
+  },
+  {
+   "id": 560704,
+   "liga": "Premier League",
+   "jornada": 17,
+   "fase": "REGULAR_SEASON",
+   "hora_cdmx": "2026-12-27 13:00",
+   "local": "Crystal Palace FC",
+   "visita": "Arsenal FC",
+   "goles_esperados": {
+    "local": 1.1425,
+    "visita": 1.8183
+   },
+   "probabilidades_modelo": {
+    "local": 0.2382,
+    "empate": 0.2299,
+    "visita": 0.5319,
+    "over_2.5": 0.568,
+    "under_2.5": 0.432
+   },
+   "h2h_temporada": [],
+   "equipo_local": {
+    "pj": 16,
+    "ataque_casa": 0.9964,
+    "defensa_casa": 1.55,
+    "ataque_fuera": 0.9857,
+    "defensa_fuera": 1.3058,
+    "gf_juego": 1.375,
+    "gc_juego": 2.375,
+    "forma_ult5": "PPEGE"
+   },
+   "equipo_visita": {
+    "pj": 16,
+    "ataque_casa": 1.3089,
+    "defensa_casa": 0.8154,
+    "ataque_fuera": 0.9385,
+    "defensa_fuera": 0.7251,
+    "gf_juego": 1.75,
+    "gc_juego": 0.875,
+    "forma_ult5": "EEEGG"
+   }
   }
  ],
  "nota": "Modelo Poisson con fuerza de ataque/defensa casa-fuera suavizada. Sin ajustar por lesiones, rotaciones ni Champions entre semana (eso lo hace el Analista).",
- "generado_utc": "2026-12-24T16:14:37Z"
+ "generado_utc": "2026-12-25T16:21:20Z"
 }
