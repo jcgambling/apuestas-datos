@@ -1,420 +1,10 @@
 {
  "deporte": "NBA",
  "temporada": "2026-27",
- "ventaja_local_pts": 0.9845,
- "juegos_terminados": 453,
+ "ventaja_local_pts": 0.9891,
+ "juegos_terminados": 458,
  "nota": "srs = puntos por encima/debajo de un equipo promedio, ajustado por rivales y localia.",
  "juegos": [
-  {
-   "id": 21717864,
-   "fecha": "2026-12-25",
-   "hora_cdmx": "2026-12-25 11:00",
-   "visita": "SAS",
-   "local": "NYK",
-   "descanso_visita": {
-    "dias": 1,
-    "back_to_back": false,
-    "juegos_ult_4_noches": 1
-   },
-   "descanso_local": {
-    "dias": 1,
-    "back_to_back": false,
-    "juegos_ult_4_noches": 1
-   },
-   "proyeccion_base": {
-    "margen_local": -6.2714,
-    "total": 218.1879,
-    "nota": "SRS + ventaja de local, sin ajustar por lesiones ni descanso (eso lo hace el Analista)"
-   },
-   "h2h_temporada": [],
-   "equipo_visita": {
-    "equipo": "SAS",
-    "srs": 8.1569,
-    "temporada": {
-     "record": "26-7",
-     "pf_juego": 114.6061,
-     "pc_juego": 105.303,
-     "margen": 9.303
-    },
-    "local": {
-     "record": "12-4",
-     "pf_juego": 114.4375,
-     "pc_juego": 104.6875,
-     "margen": 9.75
-    },
-    "visita": {
-     "record": "14-3",
-     "pf_juego": 114.7647,
-     "pc_juego": 105.8824,
-     "margen": 8.8824
-    },
-    "ultimos_10": {
-     "record": "8-2",
-     "pf_juego": 108.4,
-     "pc_juego": 101.9,
-     "margen": 6.5
-    },
-    "ultimo_juego": "2026-12-23"
-   },
-   "equipo_local": {
-    "equipo": "NYK",
-    "srs": 0.9009,
-    "temporada": {
-     "record": "15-15",
-     "pf_juego": 109.2,
-     "pc_juego": 107.2667,
-     "margen": 1.9333
-    },
-    "local": {
-     "record": "7-7",
-     "pf_juego": 110.3571,
-     "pc_juego": 106.7857,
-     "margen": 3.5714
-    },
-    "visita": {
-     "record": "8-8",
-     "pf_juego": 108.1875,
-     "pc_juego": 107.6875,
-     "margen": 0.5
-    },
-    "ultimos_10": {
-     "record": "3-7",
-     "pf_juego": 109.0,
-     "pc_juego": 112.1,
-     "margen": -3.1
-    },
-    "ultimo_juego": "2026-12-23"
-   }
-  },
-  {
-   "id": 21717865,
-   "fecha": "2026-12-25",
-   "hora_cdmx": "2026-12-25 13:30",
-   "visita": "MIA",
-   "local": "BOS",
-   "descanso_visita": {
-    "dias": 1,
-    "back_to_back": false,
-    "juegos_ult_4_noches": 1
-   },
-   "descanso_local": {
-    "dias": 1,
-    "back_to_back": false,
-    "juegos_ult_4_noches": 1
-   },
-   "proyeccion_base": {
-    "margen_local": 8.6684,
-    "total": 226.0366,
-    "nota": "SRS + ventaja de local, sin ajustar por lesiones ni descanso (eso lo hace el Analista)"
-   },
-   "h2h_temporada": [],
-   "equipo_visita": {
-    "equipo": "MIA",
-    "srs": 0.7293,
-    "temporada": {
-     "record": "20-10",
-     "pf_juego": 118.5,
-     "pc_juego": 116.7667,
-     "margen": 1.7333
-    },
-    "local": {
-     "record": "13-4",
-     "pf_juego": 122.1176,
-     "pc_juego": 116.1176,
-     "margen": 6.0
-    },
-    "visita": {
-     "record": "7-6",
-     "pf_juego": 113.7692,
-     "pc_juego": 117.6154,
-     "margen": -3.8462
-    },
-    "ultimos_10": {
-     "record": "7-3",
-     "pf_juego": 118.3,
-     "pc_juego": 115.7,
-     "margen": 2.6
-    },
-    "ultimo_juego": "2026-12-23"
-   },
-   "equipo_local": {
-    "equipo": "BOS",
-    "srs": 8.4132,
-    "temporada": {
-     "record": "23-8",
-     "pf_juego": 112.9677,
-     "pc_juego": 103.8387,
-     "margen": 9.129
-    },
-    "local": {
-     "record": "13-2",
-     "pf_juego": 116.2,
-     "pc_juego": 105.5333,
-     "margen": 10.6667
-    },
-    "visita": {
-     "record": "10-6",
-     "pf_juego": 109.9375,
-     "pc_juego": 102.25,
-     "margen": 7.6875
-    },
-    "ultimos_10": {
-     "record": "10-0",
-     "pf_juego": 116.4,
-     "pc_juego": 105.3,
-     "margen": 11.1
-    },
-    "ultimo_juego": "2026-12-23"
-   }
-  },
-  {
-   "id": 21717866,
-   "fecha": "2026-12-25",
-   "hora_cdmx": "2026-12-25 16:00",
-   "visita": "PHI",
-   "local": "LAL",
-   "descanso_visita": {
-    "dias": 1,
-    "back_to_back": false,
-    "juegos_ult_4_noches": 1
-   },
-   "descanso_local": {
-    "dias": 1,
-    "back_to_back": false,
-    "juegos_ult_4_noches": 1
-   },
-   "proyeccion_base": {
-    "margen_local": 6.7262,
-    "total": 226.0833,
-    "nota": "SRS + ventaja de local, sin ajustar por lesiones ni descanso (eso lo hace el Analista)"
-   },
-   "h2h_temporada": [],
-   "equipo_visita": {
-    "equipo": "PHI",
-    "srs": -1.7431,
-    "temporada": {
-     "record": "19-11",
-     "pf_juego": 110.2667,
-     "pc_juego": 112.3667,
-     "margen": -2.1
-    },
-    "local": {
-     "record": "11-6",
-     "pf_juego": 111.1765,
-     "pc_juego": 112.2353,
-     "margen": -1.0588
-    },
-    "visita": {
-     "record": "8-5",
-     "pf_juego": 109.0769,
-     "pc_juego": 112.5385,
-     "margen": -3.4615
-    },
-    "ultimos_10": {
-     "record": "3-7",
-     "pf_juego": 101.1,
-     "pc_juego": 113.8,
-     "margen": -12.7
-    },
-    "ultimo_juego": "2026-12-23"
-   },
-   "equipo_local": {
-    "equipo": "LAL",
-    "srs": 3.9986,
-    "temporada": {
-     "record": "23-7",
-     "pf_juego": 117.1333,
-     "pc_juego": 112.4,
-     "margen": 4.7333
-    },
-    "local": {
-     "record": "10-4",
-     "pf_juego": 118.0714,
-     "pc_juego": 114.4286,
-     "margen": 3.6429
-    },
-    "visita": {
-     "record": "13-3",
-     "pf_juego": 116.3125,
-     "pc_juego": 110.625,
-     "margen": 5.6875
-    },
-    "ultimos_10": {
-     "record": "7-3",
-     "pf_juego": 116.6,
-     "pc_juego": 114.9,
-     "margen": 1.7
-    },
-    "ultimo_juego": "2026-12-23"
-   }
-  },
-  {
-   "id": 21717867,
-   "fecha": "2026-12-25",
-   "hora_cdmx": "2026-12-25 19:00",
-   "visita": "OKC",
-   "local": "MIN",
-   "descanso_visita": {
-    "dias": 1,
-    "back_to_back": false,
-    "juegos_ult_4_noches": 2
-   },
-   "descanso_local": {
-    "dias": 1,
-    "back_to_back": false,
-    "juegos_ult_4_noches": 1
-   },
-   "proyeccion_base": {
-    "margen_local": 5.2871,
-    "total": 224.0333,
-    "nota": "SRS + ventaja de local, sin ajustar por lesiones ni descanso (eso lo hace el Analista)"
-   },
-   "h2h_temporada": [
-    "2026-11-25: MIN 113-106 OKC (visita)"
-   ],
-   "equipo_visita": {
-    "equipo": "OKC",
-    "srs": 1.6807,
-    "temporada": {
-     "record": "16-14",
-     "pf_juego": 113.2333,
-     "pc_juego": 110.8333,
-     "margen": 2.4
-    },
-    "local": {
-     "record": "8-5",
-     "pf_juego": 113.9231,
-     "pc_juego": 108.8462,
-     "margen": 5.0769
-    },
-    "visita": {
-     "record": "8-9",
-     "pf_juego": 112.7059,
-     "pc_juego": 112.3529,
-     "margen": 0.3529
-    },
-    "ultimos_10": {
-     "record": "6-4",
-     "pf_juego": 113.9,
-     "pc_juego": 110.9,
-     "margen": 3.0
-    },
-    "ultimo_juego": "2026-12-23"
-   },
-   "equipo_local": {
-    "equipo": "MIN",
-    "srs": 5.9832,
-    "temporada": {
-     "record": "21-10",
-     "pf_juego": 115.5484,
-     "pc_juego": 108.4516,
-     "margen": 7.0968
-    },
-    "local": {
-     "record": "10-7",
-     "pf_juego": 114.2353,
-     "pc_juego": 107.6471,
-     "margen": 6.5882
-    },
-    "visita": {
-     "record": "11-3",
-     "pf_juego": 117.1429,
-     "pc_juego": 109.4286,
-     "margen": 7.7143
-    },
-    "ultimos_10": {
-     "record": "6-4",
-     "pf_juego": 114.9,
-     "pc_juego": 114.0,
-     "margen": 0.9
-    },
-    "ultimo_juego": "2026-12-23"
-   }
-  },
-  {
-   "id": 21717868,
-   "fecha": "2026-12-25",
-   "hora_cdmx": "2026-12-25 21:30",
-   "visita": "DEN",
-   "local": "GSW",
-   "descanso_visita": {
-    "dias": 1,
-    "back_to_back": false,
-    "juegos_ult_4_noches": 1
-   },
-   "descanso_local": {
-    "dias": 1,
-    "back_to_back": false,
-    "juegos_ult_4_noches": 2
-   },
-   "proyeccion_base": {
-    "margen_local": -0.9342,
-    "total": 228.9655,
-    "nota": "SRS + ventaja de local, sin ajustar por lesiones ni descanso (eso lo hace el Analista)"
-   },
-   "h2h_temporada": [
-    "2026-10-26: GSW 134-114 DEN (visita)",
-    "2026-12-10: GSW 142-117 DEN (local)"
-   ],
-   "equipo_visita": {
-    "equipo": "DEN",
-    "srs": 1.6474,
-    "temporada": {
-     "record": "16-12",
-     "pf_juego": 116.1071,
-     "pc_juego": 114.8571,
-     "margen": 1.25
-    },
-    "local": {
-     "record": "5-6",
-     "pf_juego": 115.7273,
-     "pc_juego": 117.8182,
-     "margen": -2.0909
-    },
-    "visita": {
-     "record": "11-6",
-     "pf_juego": 116.3529,
-     "pc_juego": 112.9412,
-     "margen": 3.4118
-    },
-    "ultimos_10": {
-     "record": "5-5",
-     "pf_juego": 117.0,
-     "pc_juego": 114.3,
-     "margen": 2.7
-    },
-    "ultimo_juego": "2026-12-23"
-   },
-   "equipo_local": {
-    "equipo": "GSW",
-    "srs": -0.2714,
-    "temporada": {
-     "record": "15-15",
-     "pf_juego": 113.2333,
-     "pc_juego": 113.7333,
-     "margen": -0.5
-    },
-    "local": {
-     "record": "10-3",
-     "pf_juego": 118.1538,
-     "pc_juego": 107.3846,
-     "margen": 10.7692
-    },
-    "visita": {
-     "record": "5-12",
-     "pf_juego": 109.4706,
-     "pc_juego": 118.5882,
-     "margen": -9.1176
-    },
-    "ultimos_10": {
-     "record": "4-6",
-     "pf_juego": 117.8,
-     "pc_juego": 117.8,
-     "margen": 0.0
-    },
-    "ultimo_juego": "2026-12-23"
-   }
-  },
   {
    "id": 21718355,
    "fecha": "2026-12-26",
@@ -432,14 +22,14 @@
     "juegos_ult_4_noches": 1
    },
    "proyeccion_base": {
-    "margen_local": -7.9924,
+    "margen_local": -7.7597,
     "total": 223.6005,
     "nota": "SRS + ventaja de local, sin ajustar por lesiones ni descanso (eso lo hace el Analista)"
    },
    "h2h_temporada": [],
    "equipo_visita": {
     "equipo": "POR",
-    "srs": 3.2768,
+    "srs": 3.2261,
     "temporada": {
      "record": "17-13",
      "pf_juego": 112.8667,
@@ -468,7 +58,7 @@
    },
    "equipo_local": {
     "equipo": "WAS",
-    "srs": -5.7002,
+    "srs": -5.5227,
     "temporada": {
      "record": "11-20",
      "pf_juego": 108.9032,
@@ -513,7 +103,7 @@
     "juegos_ult_4_noches": 1
    },
    "proyeccion_base": {
-    "margen_local": 8.6197,
+    "margen_local": 8.5703,
     "total": 219.569,
     "nota": "SRS + ventaja de local, sin ajustar por lesiones ni descanso (eso lo hace el Analista)"
    },
@@ -523,7 +113,7 @@
    ],
    "equipo_visita": {
     "equipo": "CHA",
-    "srs": -4.5034,
+    "srs": -4.3603,
     "temporada": {
      "record": "11-18",
      "pf_juego": 104.7931,
@@ -552,7 +142,7 @@
    },
    "equipo_local": {
     "equipo": "ATL",
-    "srs": 3.1317,
+    "srs": 3.2209,
     "temporada": {
      "record": "18-11",
      "pf_juego": 114.2414,
@@ -597,14 +187,14 @@
     "juegos_ult_4_noches": 1
    },
    "proyeccion_base": {
-    "margen_local": -3.7269,
+    "margen_local": -3.9337,
     "total": 227.572,
     "nota": "SRS + ventaja de local, sin ajustar por lesiones ni descanso (eso lo hace el Analista)"
    },
    "h2h_temporada": [],
    "equipo_visita": {
     "equipo": "IND",
-    "srs": 0.7964,
+    "srs": 0.8221,
     "temporada": {
      "record": "13-17",
      "pf_juego": 113.7667,
@@ -633,7 +223,7 @@
    },
    "equipo_local": {
     "equipo": "UTA",
-    "srs": -3.9151,
+    "srs": -4.1006,
     "temporada": {
      "record": "8-23",
      "pf_juego": 111.3548,
@@ -678,7 +268,7 @@
     "juegos_ult_4_noches": 1
    },
    "proyeccion_base": {
-    "margen_local": 3.5715,
+    "margen_local": 3.8643,
     "total": 227.4844,
     "nota": "SRS + ventaja de local, sin ajustar por lesiones ni descanso (eso lo hace el Analista)"
    },
@@ -688,7 +278,7 @@
    ],
    "equipo_visita": {
     "equipo": "NOP",
-    "srs": -6.6445,
+    "srs": -6.7658,
     "temporada": {
      "record": "8-24",
      "pf_juego": 112.3438,
@@ -717,7 +307,7 @@
    },
    "equipo_local": {
     "equipo": "BKN",
-    "srs": -4.0576,
+    "srs": -3.8905,
     "temporada": {
      "record": "11-19",
      "pf_juego": 109.8333,
@@ -762,7 +352,7 @@
     "juegos_ult_4_noches": 1
    },
    "proyeccion_base": {
-    "margen_local": 1.0912,
+    "margen_local": 1.2182,
     "total": 221.2638,
     "nota": "SRS + ventaja de local, sin ajustar por lesiones ni descanso (eso lo hace el Analista)"
    },
@@ -772,7 +362,7 @@
    ],
    "equipo_visita": {
     "equipo": "TOR",
-    "srs": -0.9312,
+    "srs": -0.8463,
     "temporada": {
      "record": "12-18",
      "pf_juego": 111.3,
@@ -801,7 +391,7 @@
    },
    "equipo_local": {
     "equipo": "ORL",
-    "srs": -0.8245,
+    "srs": -0.6172,
     "temporada": {
      "record": "15-14",
      "pf_juego": 109.5862,
@@ -846,14 +436,14 @@
     "juegos_ult_4_noches": 1
    },
    "proyeccion_base": {
-    "margen_local": -4.5727,
+    "margen_local": -4.6737,
     "total": 227.1667,
     "nota": "SRS + ventaja de local, sin ajustar por lesiones ni descanso (eso lo hace el Analista)"
    },
    "h2h_temporada": [],
    "equipo_visita": {
     "equipo": "DET",
-    "srs": 3.0352,
+    "srs": 3.21,
     "temporada": {
      "record": "17-13",
      "pf_juego": 111.2667,
@@ -882,7 +472,7 @@
    },
    "equipo_local": {
     "equipo": "CHI",
-    "srs": -2.522,
+    "srs": -2.4528,
     "temporada": {
      "record": "13-17",
      "pf_juego": 115.8667,
@@ -927,7 +517,7 @@
     "juegos_ult_4_noches": 1
    },
    "proyeccion_base": {
-    "margen_local": 4.9629,
+    "margen_local": 5.0841,
     "total": 225.9201,
     "nota": "SRS + ventaja de local, sin ajustar por lesiones ni descanso (eso lo hace el Analista)"
    },
@@ -936,7 +526,7 @@
    ],
    "equipo_visita": {
     "equipo": "PHX",
-    "srs": -1.0383,
+    "srs": -1.1259,
     "temporada": {
      "record": "15-15",
      "pf_juego": 112.0333,
@@ -965,7 +555,7 @@
    },
    "equipo_local": {
     "equipo": "DAL",
-    "srs": 2.9401,
+    "srs": 2.9691,
     "temporada": {
      "record": "18-11",
      "pf_juego": 114.3448,
@@ -1010,7 +600,7 @@
     "juegos_ult_4_noches": 1
    },
    "proyeccion_base": {
-    "margen_local": -10.7478,
+    "margen_local": -10.8709,
     "total": 224.2112,
     "nota": "SRS + ventaja de local, sin ajustar por lesiones ni descanso (eso lo hace el Analista)"
    },
@@ -1019,7 +609,7 @@
    ],
    "equipo_visita": {
     "equipo": "MEM",
-    "srs": 5.519,
+    "srs": 5.4104,
     "temporada": {
      "record": "21-11",
      "pf_juego": 115.5,
@@ -1048,7 +638,7 @@
    },
    "equipo_local": {
     "equipo": "LAC",
-    "srs": -6.2134,
+    "srs": -6.4496,
     "temporada": {
      "record": "6-23",
      "pf_juego": 108.3448,
@@ -1075,12 +665,1030 @@
     },
     "ultimo_juego": "2026-12-23"
    }
+  },
+  {
+   "id": 21718364,
+   "fecha": "2026-12-27",
+   "hora_cdmx": "2026-12-27 14:30",
+   "visita": "OKC",
+   "local": "HOU",
+   "descanso_visita": {
+    "dias": 1,
+    "back_to_back": false,
+    "juegos_ult_4_noches": 1
+   },
+   "descanso_local": {
+    "dias": 3,
+    "back_to_back": false,
+    "juegos_ult_4_noches": 0
+   },
+   "proyeccion_base": {
+    "margen_local": 8.2024,
+    "total": 225.6172,
+    "nota": "SRS + ventaja de local, sin ajustar por lesiones ni descanso (eso lo hace el Analista)"
+   },
+   "h2h_temporada": [
+    "2026-10-31: HOU 119-98 OKC (local)"
+   ],
+   "equipo_visita": {
+    "equipo": "OKC",
+    "srs": 1.9696,
+    "temporada": {
+     "record": "17-14",
+     "pf_juego": 113.2581,
+     "pc_juego": 110.7097,
+     "margen": 2.5484
+    },
+    "local": {
+     "record": "8-5",
+     "pf_juego": 113.9231,
+     "pc_juego": 108.8462,
+     "margen": 5.0769
+    },
+    "visita": {
+     "record": "9-9",
+     "pf_juego": 112.7778,
+     "pc_juego": 112.0556,
+     "margen": 0.7222
+    },
+    "ultimos_10": {
+     "record": "6-4",
+     "pf_juego": 114.4,
+     "pc_juego": 111.5,
+     "margen": 2.9
+    },
+    "ultimo_juego": "2026-12-25"
+   },
+   "equipo_local": {
+    "equipo": "HOU",
+    "srs": 9.1829,
+    "temporada": {
+     "record": "22-8",
+     "pf_juego": 118.2333,
+     "pc_juego": 109.0333,
+     "margen": 9.2
+    },
+    "local": {
+     "record": "14-2",
+     "pf_juego": 117.1875,
+     "pc_juego": 106.75,
+     "margen": 10.4375
+    },
+    "visita": {
+     "record": "8-6",
+     "pf_juego": 119.4286,
+     "pc_juego": 111.6429,
+     "margen": 7.7857
+    },
+    "ultimos_10": {
+     "record": "7-3",
+     "pf_juego": 117.4,
+     "pc_juego": 109.0,
+     "margen": 8.4
+    },
+    "ultimo_juego": "2026-12-23"
+   }
+  },
+  {
+   "id": 21718365,
+   "fecha": "2026-12-27",
+   "hora_cdmx": "2026-12-27 17:00",
+   "visita": "WAS",
+   "local": "CLE",
+   "descanso_visita": {
+    "dias": 3,
+    "back_to_back": false,
+    "juegos_ult_4_noches": 0
+   },
+   "descanso_local": {
+    "dias": 3,
+    "back_to_back": false,
+    "juegos_ult_4_noches": 0
+   },
+   "proyeccion_base": {
+    "margen_local": 4.71,
+    "total": 228.0645,
+    "nota": "SRS + ventaja de local, sin ajustar por lesiones ni descanso (eso lo hace el Analista)"
+   },
+   "h2h_temporada": [
+    "2026-10-28: CLE 121-111 WAS (local)",
+    "2026-12-23: CLE 125-112 WAS (visita)"
+   ],
+   "equipo_visita": {
+    "equipo": "WAS",
+    "srs": -5.5227,
+    "temporada": {
+     "record": "11-20",
+     "pf_juego": 108.9032,
+     "pc_juego": 115.0645,
+     "margen": -6.1613
+    },
+    "local": {
+     "record": "6-9",
+     "pf_juego": 110.4667,
+     "pc_juego": 115.3333,
+     "margen": -4.8667
+    },
+    "visita": {
+     "record": "5-11",
+     "pf_juego": 107.4375,
+     "pc_juego": 114.8125,
+     "margen": -7.375
+    },
+    "ultimos_10": {
+     "record": "4-6",
+     "pf_juego": 108.0,
+     "pc_juego": 112.8,
+     "margen": -4.8
+    },
+    "ultimo_juego": "2026-12-23"
+   },
+   "equipo_local": {
+    "equipo": "CLE",
+    "srs": -1.8018,
+    "temporada": {
+     "record": "14-17",
+     "pf_juego": 115.3226,
+     "pc_juego": 116.8387,
+     "margen": -1.5161
+    },
+    "local": {
+     "record": "9-8",
+     "pf_juego": 116.4118,
+     "pc_juego": 115.7059,
+     "margen": 0.7059
+    },
+    "visita": {
+     "record": "5-9",
+     "pf_juego": 114.0,
+     "pc_juego": 118.2143,
+     "margen": -4.2143
+    },
+    "ultimos_10": {
+     "record": "5-5",
+     "pf_juego": 111.9,
+     "pc_juego": 115.1,
+     "margen": -3.2
+    },
+    "ultimo_juego": "2026-12-23"
+   }
+  },
+  {
+   "id": 21718366,
+   "fecha": "2026-12-27",
+   "hora_cdmx": "2026-12-27 17:00",
+   "visita": "CHA",
+   "local": "MIA",
+   "descanso_visita": {
+    "dias": 3,
+    "back_to_back": false,
+    "juegos_ult_4_noches": 0
+   },
+   "descanso_local": {
+    "dias": 1,
+    "back_to_back": false,
+    "juegos_ult_4_noches": 1
+   },
+   "proyeccion_base": {
+    "margen_local": 4.9104,
+    "total": 224.0467,
+    "nota": "SRS + ventaja de local, sin ajustar por lesiones ni descanso (eso lo hace el Analista)"
+   },
+   "h2h_temporada": [
+    "2026-10-24: MIA 110-115 CHA (visita)"
+   ],
+   "equipo_visita": {
+    "equipo": "CHA",
+    "srs": -4.3603,
+    "temporada": {
+     "record": "11-18",
+     "pf_juego": 104.7931,
+     "pc_juego": 108.6552,
+     "margen": -3.8621
+    },
+    "local": {
+     "record": "8-9",
+     "pf_juego": 106.4706,
+     "pc_juego": 110.1765,
+     "margen": -3.7059
+    },
+    "visita": {
+     "record": "3-9",
+     "pf_juego": 102.4167,
+     "pc_juego": 106.5,
+     "margen": -4.0833
+    },
+    "ultimos_10": {
+     "record": "6-4",
+     "pf_juego": 109.3,
+     "pc_juego": 104.9,
+     "margen": 4.4
+    },
+    "ultimo_juego": "2026-12-23"
+   },
+   "equipo_local": {
+    "equipo": "MIA",
+    "srs": -0.439,
+    "temporada": {
+     "record": "20-11",
+     "pf_juego": 117.4194,
+     "pc_juego": 117.2258,
+     "margen": 0.1935
+    },
+    "local": {
+     "record": "13-4",
+     "pf_juego": 122.1176,
+     "pc_juego": 116.1176,
+     "margen": 6.0
+    },
+    "visita": {
+     "record": "7-7",
+     "pf_juego": 111.7143,
+     "pc_juego": 118.5714,
+     "margen": -6.8571
+    },
+    "ultimos_10": {
+     "record": "6-4",
+     "pf_juego": 114.3,
+     "pc_juego": 116.7,
+     "margen": -2.4
+    },
+    "ultimo_juego": "2026-12-25"
+   }
+  },
+  {
+   "id": 21718367,
+   "fecha": "2026-12-27",
+   "hora_cdmx": "2026-12-27 17:00",
+   "visita": "BKN",
+   "local": "NYK",
+   "descanso_visita": {
+    "dias": 3,
+    "back_to_back": false,
+    "juegos_ult_4_noches": 0
+   },
+   "descanso_local": {
+    "dias": 1,
+    "back_to_back": false,
+    "juegos_ult_4_noches": 1
+   },
+   "proyeccion_base": {
+    "margen_local": 5.9695,
+    "total": 219.7097,
+    "nota": "SRS + ventaja de local, sin ajustar por lesiones ni descanso (eso lo hace el Analista)"
+   },
+   "h2h_temporada": [
+    "2026-11-02: NYK 103-90 BKN (local)"
+   ],
+   "equipo_visita": {
+    "equipo": "BKN",
+    "srs": -3.8905,
+    "temporada": {
+     "record": "11-19",
+     "pf_juego": 109.8333,
+     "pc_juego": 114.1667,
+     "margen": -4.3333
+    },
+    "local": {
+     "record": "4-11",
+     "pf_juego": 107.3333,
+     "pc_juego": 113.4,
+     "margen": -6.0667
+    },
+    "visita": {
+     "record": "7-8",
+     "pf_juego": 112.3333,
+     "pc_juego": 114.9333,
+     "margen": -2.6
+    },
+    "ultimos_10": {
+     "record": "6-4",
+     "pf_juego": 109.3,
+     "pc_juego": 105.5,
+     "margen": 3.8
+    },
+    "ultimo_juego": "2026-12-23"
+   },
+   "equipo_local": {
+    "equipo": "NYK",
+    "srs": 1.0899,
+    "temporada": {
+     "record": "15-16",
+     "pf_juego": 108.6129,
+     "pc_juego": 106.8065,
+     "margen": 1.8065
+    },
+    "local": {
+     "record": "7-8",
+     "pf_juego": 109.0667,
+     "pc_juego": 105.8667,
+     "margen": 3.2
+    },
+    "visita": {
+     "record": "8-8",
+     "pf_juego": 108.1875,
+     "pc_juego": 107.6875,
+     "margen": 0.5
+    },
+    "ultimos_10": {
+     "record": "3-7",
+     "pf_juego": 106.4,
+     "pc_juego": 109.1,
+     "margen": -2.7
+    },
+    "ultimo_juego": "2026-12-25"
+   }
+  },
+  {
+   "id": 21718368,
+   "fecha": "2026-12-27",
+   "hora_cdmx": "2026-12-27 17:00",
+   "visita": "MIL",
+   "local": "ORL",
+   "descanso_visita": {
+    "dias": 3,
+    "back_to_back": false,
+    "juegos_ult_4_noches": 0
+   },
+   "descanso_local": {
+    "dias": 3,
+    "back_to_back": false,
+    "juegos_ult_4_noches": 0
+   },
+   "proyeccion_base": {
+    "margen_local": 9.0591,
+    "total": 223.945,
+    "nota": "SRS + ventaja de local, sin ajustar por lesiones ni descanso (eso lo hace el Analista)"
+   },
+   "h2h_temporada": [
+    "2026-11-13: ORL 107-99 MIL (local)"
+   ],
+   "equipo_visita": {
+    "equipo": "MIL",
+    "srs": -8.6873,
+    "temporada": {
+     "record": "5-27",
+     "pf_juego": 109.1875,
+     "pc_juego": 119.875,
+     "margen": -10.6875
+    },
+    "local": {
+     "record": "4-13",
+     "pf_juego": 110.1765,
+     "pc_juego": 118.3529,
+     "margen": -8.1765
+    },
+    "visita": {
+     "record": "1-14",
+     "pf_juego": 108.0667,
+     "pc_juego": 121.6,
+     "margen": -13.5333
+    },
+    "ultimos_10": {
+     "record": "1-9",
+     "pf_juego": 107.3,
+     "pc_juego": 120.3,
+     "margen": -13.0
+    },
+    "ultimo_juego": "2026-12-23"
+   },
+   "equipo_local": {
+    "equipo": "ORL",
+    "srs": -0.6172,
+    "temporada": {
+     "record": "15-14",
+     "pf_juego": 109.5862,
+     "pc_juego": 109.2414,
+     "margen": 0.3448
+    },
+    "local": {
+     "record": "3-9",
+     "pf_juego": 109.5,
+     "pc_juego": 112.5833,
+     "margen": -3.0833
+    },
+    "visita": {
+     "record": "12-5",
+     "pf_juego": 109.6471,
+     "pc_juego": 106.8824,
+     "margen": 2.7647
+    },
+    "ultimos_10": {
+     "record": "6-4",
+     "pf_juego": 112.8,
+     "pc_juego": 106.6,
+     "margen": 6.2
+    },
+    "ultimo_juego": "2026-12-23"
+   }
+  },
+  {
+   "id": 21718369,
+   "fecha": "2026-12-27",
+   "hora_cdmx": "2026-12-27 17:00",
+   "visita": "UTA",
+   "local": "SAC",
+   "descanso_visita": {
+    "dias": 3,
+    "back_to_back": false,
+    "juegos_ult_4_noches": 0
+   },
+   "descanso_local": {
+    "dias": 3,
+    "back_to_back": false,
+    "juegos_ult_4_noches": 0
+   },
+   "proyeccion_base": {
+    "margen_local": -5.526,
+    "total": 227.0973,
+    "nota": "SRS + ventaja de local, sin ajustar por lesiones ni descanso (eso lo hace el Analista)"
+   },
+   "h2h_temporada": [],
+   "equipo_visita": {
+    "equipo": "UTA",
+    "srs": -4.1006,
+    "temporada": {
+     "record": "8-23",
+     "pf_juego": 111.3548,
+     "pc_juego": 117.3226,
+     "margen": -5.9677
+    },
+    "local": {
+     "record": "3-12",
+     "pf_juego": 111.7333,
+     "pc_juego": 117.0,
+     "margen": -5.2667
+    },
+    "visita": {
+     "record": "5-11",
+     "pf_juego": 111.0,
+     "pc_juego": 117.625,
+     "margen": -6.625
+    },
+    "ultimos_10": {
+     "record": "4-6",
+     "pf_juego": 118.4,
+     "pc_juego": 122.0,
+     "margen": -3.6
+    },
+    "ultimo_juego": "2026-12-23"
+   },
+   "equipo_local": {
+    "equipo": "SAC",
+    "srs": -10.6157,
+    "temporada": {
+     "record": "4-25",
+     "pf_juego": 106.7931,
+     "pc_juego": 118.7241,
+     "margen": -11.931
+    },
+    "local": {
+     "record": "2-14",
+     "pf_juego": 106.625,
+     "pc_juego": 117.375,
+     "margen": -10.75
+    },
+    "visita": {
+     "record": "2-11",
+     "pf_juego": 107.0,
+     "pc_juego": 120.3846,
+     "margen": -13.3846
+    },
+    "ultimos_10": {
+     "record": "2-8",
+     "pf_juego": 107.3,
+     "pc_juego": 116.9,
+     "margen": -9.6
+    },
+    "ultimo_juego": "2026-12-23"
+   }
+  },
+  {
+   "id": 21718370,
+   "fecha": "2026-12-27",
+   "hora_cdmx": "2026-12-27 18:00",
+   "visita": "POR",
+   "local": "DET",
+   "descanso_visita": {
+    "dias": 3,
+    "back_to_back": false,
+    "juegos_ult_4_noches": 0
+   },
+   "descanso_local": {
+    "dias": 3,
+    "back_to_back": false,
+    "juegos_ult_4_noches": 0
+   },
+   "proyeccion_base": {
+    "margen_local": 0.973,
+    "total": 221.4167,
+    "nota": "SRS + ventaja de local, sin ajustar por lesiones ni descanso (eso lo hace el Analista)"
+   },
+   "h2h_temporada": [],
+   "equipo_visita": {
+    "equipo": "POR",
+    "srs": 3.2261,
+    "temporada": {
+     "record": "17-13",
+     "pf_juego": 112.8667,
+     "pc_juego": 110.3667,
+     "margen": 2.5
+    },
+    "local": {
+     "record": "7-6",
+     "pf_juego": 111.5385,
+     "pc_juego": 109.3846,
+     "margen": 2.1538
+    },
+    "visita": {
+     "record": "10-7",
+     "pf_juego": 113.8824,
+     "pc_juego": 111.1176,
+     "margen": 2.7647
+    },
+    "ultimos_10": {
+     "record": "3-7",
+     "pf_juego": 105.6,
+     "pc_juego": 112.1,
+     "margen": -6.5
+    },
+    "ultimo_juego": "2026-12-23"
+   },
+   "equipo_local": {
+    "equipo": "DET",
+    "srs": 3.21,
+    "temporada": {
+     "record": "17-13",
+     "pf_juego": 111.2667,
+     "pc_juego": 108.3333,
+     "margen": 2.9333
+    },
+    "local": {
+     "record": "7-7",
+     "pf_juego": 108.7143,
+     "pc_juego": 107.0714,
+     "margen": 1.6429
+    },
+    "visita": {
+     "record": "10-6",
+     "pf_juego": 113.5,
+     "pc_juego": 109.4375,
+     "margen": 4.0625
+    },
+    "ultimos_10": {
+     "record": "4-6",
+     "pf_juego": 109.4,
+     "pc_juego": 112.2,
+     "margen": -2.8
+    },
+    "ultimo_juego": "2026-12-23"
+   }
+  },
+  {
+   "id": 21718371,
+   "fecha": "2026-12-27",
+   "hora_cdmx": "2026-12-27 18:00",
+   "visita": "ATL",
+   "local": "SAS",
+   "descanso_visita": {
+    "dias": 3,
+    "back_to_back": false,
+    "juegos_ult_4_noches": 0
+   },
+   "descanso_local": {
+    "dias": 1,
+    "back_to_back": false,
+    "juegos_ult_4_noches": 1
+   },
+   "proyeccion_base": {
+    "margen_local": 5.7958,
+    "total": 222.2713,
+    "nota": "SRS + ventaja de local, sin ajustar por lesiones ni descanso (eso lo hace el Analista)"
+   },
+   "h2h_temporada": [],
+   "equipo_visita": {
+    "equipo": "ATL",
+    "srs": 3.2209,
+    "temporada": {
+     "record": "18-11",
+     "pf_juego": 114.2414,
+     "pc_juego": 111.4483,
+     "margen": 2.7931
+    },
+    "local": {
+     "record": "8-6",
+     "pf_juego": 114.3571,
+     "pc_juego": 112.9286,
+     "margen": 1.4286
+    },
+    "visita": {
+     "record": "10-5",
+     "pf_juego": 114.1333,
+     "pc_juego": 110.0667,
+     "margen": 4.0667
+    },
+    "ultimos_10": {
+     "record": "5-5",
+     "pf_juego": 111.0,
+     "pc_juego": 110.7,
+     "margen": 0.3
+    },
+    "ultimo_juego": "2026-12-23"
+   },
+   "equipo_local": {
+    "equipo": "SAS",
+    "srs": 8.0276,
+    "temporada": {
+     "record": "27-7",
+     "pf_juego": 113.9706,
+     "pc_juego": 104.8824,
+     "margen": 9.0882
+    },
+    "local": {
+     "record": "12-4",
+     "pf_juego": 114.4375,
+     "pc_juego": 104.6875,
+     "margen": 9.75
+    },
+    "visita": {
+     "record": "15-3",
+     "pf_juego": 113.5556,
+     "pc_juego": 105.0556,
+     "margen": 8.5
+    },
+    "ultimos_10": {
+     "record": "8-2",
+     "pf_juego": 104.8,
+     "pc_juego": 98.8,
+     "margen": 6.0
+    },
+    "ultimo_juego": "2026-12-25"
+   }
+  },
+  {
+   "id": 21718372,
+   "fecha": "2026-12-27",
+   "hora_cdmx": "2026-12-27 19:00",
+   "visita": "IND",
+   "local": "DEN",
+   "descanso_visita": {
+    "dias": 3,
+    "back_to_back": false,
+    "juegos_ult_4_noches": 0
+   },
+   "descanso_local": {
+    "dias": 1,
+    "back_to_back": false,
+    "juegos_ult_4_noches": 1
+   },
+   "proyeccion_base": {
+    "margen_local": 2.0075,
+    "total": 228.5954,
+    "nota": "SRS + ventaja de local, sin ajustar por lesiones ni descanso (eso lo hace el Analista)"
+   },
+   "h2h_temporada": [
+    "2026-11-07: DEN 114-102 IND (visita)"
+   ],
+   "equipo_visita": {
+    "equipo": "IND",
+    "srs": 0.8221,
+    "temporada": {
+     "record": "13-17",
+     "pf_juego": 113.7667,
+     "pc_juego": 112.7,
+     "margen": 1.0667
+    },
+    "local": {
+     "record": "6-8",
+     "pf_juego": 109.6429,
+     "pc_juego": 110.1429,
+     "margen": -0.5
+    },
+    "visita": {
+     "record": "7-9",
+     "pf_juego": 117.375,
+     "pc_juego": 114.9375,
+     "margen": 2.4375
+    },
+    "ultimos_10": {
+     "record": "7-3",
+     "pf_juego": 119.6,
+     "pc_juego": 107.9,
+     "margen": 11.7
+    },
+    "ultimo_juego": "2026-12-23"
+   },
+   "equipo_local": {
+    "equipo": "DEN",
+    "srs": 1.8406,
+    "temporada": {
+     "record": "17-12",
+     "pf_juego": 116.1034,
+     "pc_juego": 114.6207,
+     "margen": 1.4828
+    },
+    "local": {
+     "record": "5-6",
+     "pf_juego": 115.7273,
+     "pc_juego": 117.8182,
+     "margen": -2.0909
+    },
+    "visita": {
+     "record": "12-6",
+     "pf_juego": 116.3333,
+     "pc_juego": 112.6667,
+     "margen": 3.6667
+    },
+    "ultimos_10": {
+     "record": "6-4",
+     "pf_juego": 118.7,
+     "pc_juego": 113.9,
+     "margen": 4.8
+    },
+    "ultimo_juego": "2026-12-25"
+   }
+  },
+  {
+   "id": 21718373,
+   "fecha": "2026-12-27",
+   "hora_cdmx": "2026-12-27 19:30",
+   "visita": "MIN",
+   "local": "GSW",
+   "descanso_visita": {
+    "dias": 1,
+    "back_to_back": false,
+    "juegos_ult_4_noches": 1
+   },
+   "descanso_local": {
+    "dias": 1,
+    "back_to_back": false,
+    "juegos_ult_4_noches": 1
+   },
+   "proyeccion_base": {
+    "margen_local": -5.0895,
+    "total": 225.3886,
+    "nota": "SRS + ventaja de local, sin ajustar por lesiones ni descanso (eso lo hace el Analista)"
+   },
+   "h2h_temporada": [
+    "2026-10-28: GSW 119-114 MIN (visita)"
+   ],
+   "equipo_visita": {
+    "equipo": "MIN",
+    "srs": 5.4649,
+    "temporada": {
+     "record": "21-11",
+     "pf_juego": 115.2812,
+     "pc_juego": 108.625,
+     "margen": 6.6562
+    },
+    "local": {
+     "record": "10-8",
+     "pf_juego": 113.8333,
+     "pc_juego": 108.0,
+     "margen": 5.8333
+    },
+    "visita": {
+     "record": "11-3",
+     "pf_juego": 117.1429,
+     "pc_juego": 109.4286,
+     "margen": 7.7143
+    },
+    "ultimos_10": {
+     "record": "5-5",
+     "pf_juego": 114.3,
+     "pc_juego": 115.0,
+     "margen": -0.7
+    },
+    "ultimo_juego": "2026-12-25"
+   },
+   "equipo_local": {
+    "equipo": "GSW",
+    "srs": -0.6137,
+    "temporada": {
+     "record": "15-16",
+     "pf_juego": 113.0645,
+     "pc_juego": 113.8065,
+     "margen": -0.7419
+    },
+    "local": {
+     "record": "10-4",
+     "pf_juego": 117.4286,
+     "pc_juego": 108.0,
+     "margen": 9.4286
+    },
+    "visita": {
+     "record": "5-12",
+     "pf_juego": 109.4706,
+     "pc_juego": 118.5882,
+     "margen": -9.1176
+    },
+    "ultimos_10": {
+     "record": "4-6",
+     "pf_juego": 117.6,
+     "pc_juego": 118.0,
+     "margen": -0.4
+    },
+    "ultimo_juego": "2026-12-25"
+   }
+  },
+  {
+   "id": 21718374,
+   "fecha": "2026-12-27",
+   "hora_cdmx": "2026-12-27 20:00",
+   "visita": "PHI",
+   "local": "LAC",
+   "descanso_visita": {
+    "dias": 1,
+    "back_to_back": false,
+    "juegos_ult_4_noches": 1
+   },
+   "descanso_local": {
+    "dias": 3,
+    "back_to_back": false,
+    "juegos_ult_4_noches": 0
+   },
+   "proyeccion_base": {
+    "margen_local": -4.697,
+    "total": 223.5217,
+    "nota": "SRS + ventaja de local, sin ajustar por lesiones ni descanso (eso lo hace el Analista)"
+   },
+   "h2h_temporada": [],
+   "equipo_visita": {
+    "equipo": "PHI",
+    "srs": -0.7636,
+    "temporada": {
+     "record": "20-11",
+     "pf_juego": 110.7742,
+     "pc_juego": 112.0968,
+     "margen": -1.3226
+    },
+    "local": {
+     "record": "11-6",
+     "pf_juego": 111.1765,
+     "pc_juego": 112.2353,
+     "margen": -1.0588
+    },
+    "visita": {
+     "record": "9-5",
+     "pf_juego": 110.2857,
+     "pc_juego": 111.9286,
+     "margen": -1.6429
+    },
+    "ultimos_10": {
+     "record": "4-6",
+     "pf_juego": 104.4,
+     "pc_juego": 111.1,
+     "margen": -6.7
+    },
+    "ultimo_juego": "2026-12-25"
+   },
+   "equipo_local": {
+    "equipo": "LAC",
+    "srs": -6.4496,
+    "temporada": {
+     "record": "6-23",
+     "pf_juego": 108.3448,
+     "pc_juego": 115.8276,
+     "margen": -7.4828
+    },
+    "local": {
+     "record": "5-9",
+     "pf_juego": 112.7857,
+     "pc_juego": 116.8571,
+     "margen": -4.0714
+    },
+    "visita": {
+     "record": "1-14",
+     "pf_juego": 104.2,
+     "pc_juego": 114.8667,
+     "margen": -10.6667
+    },
+    "ultimos_10": {
+     "record": "2-8",
+     "pf_juego": 106.7,
+     "pc_juego": 115.4,
+     "margen": -8.7
+    },
+    "ultimo_juego": "2026-12-23"
+   }
+  },
+  {
+   "id": 21718375,
+   "fecha": "2026-12-27",
+   "hora_cdmx": "2026-12-27 20:00",
+   "visita": "MEM",
+   "local": "LAL",
+   "descanso_visita": {
+    "dias": 3,
+    "back_to_back": false,
+    "juegos_ult_4_noches": 0
+   },
+   "descanso_local": {
+    "dias": 1,
+    "back_to_back": false,
+    "juegos_ult_4_noches": 1
+   },
+   "proyeccion_base": {
+    "margen_local": -1.4413,
+    "total": 226.8992,
+    "nota": "SRS + ventaja de local, sin ajustar por lesiones ni descanso (eso lo hace el Analista)"
+   },
+   "h2h_temporada": [
+    "2026-11-29: LAL 103-95 MEM (visita)"
+   ],
+   "equipo_visita": {
+    "equipo": "MEM",
+    "srs": 5.4104,
+    "temporada": {
+     "record": "21-11",
+     "pf_juego": 115.5,
+     "pc_juego": 108.75,
+     "margen": 6.75
+    },
+    "local": {
+     "record": "9-8",
+     "pf_juego": 117.1765,
+     "pc_juego": 111.5294,
+     "margen": 5.6471
+    },
+    "visita": {
+     "record": "12-3",
+     "pf_juego": 113.6,
+     "pc_juego": 105.6,
+     "margen": 8.0
+    },
+    "ultimos_10": {
+     "record": "6-4",
+     "pf_juego": 110.9,
+     "pc_juego": 106.2,
+     "margen": 4.7
+    },
+    "ultimo_juego": "2026-12-23"
+   },
+   "equipo_local": {
+    "equipo": "LAL",
+    "srs": 2.98,
+    "temporada": {
+     "record": "23-8",
+     "pf_juego": 116.7097,
+     "pc_juego": 112.8387,
+     "margen": 3.871
+    },
+    "local": {
+     "record": "10-5",
+     "pf_juego": 117.1333,
+     "pc_juego": 115.2,
+     "margen": 1.9333
+    },
+    "visita": {
+     "record": "13-3",
+     "pf_juego": 116.3125,
+     "pc_juego": 110.625,
+     "margen": 5.6875
+    },
+    "ultimos_10": {
+     "record": "7-3",
+     "pf_juego": 116.5,
+     "pc_juego": 116.5,
+     "margen": 0.0
+    },
+    "ultimo_juego": "2026-12-25"
+   }
   }
  ],
  "equipos": [
   {
+   "equipo": "BOS",
+   "srs": 9.6388,
+   "temporada": {
+    "record": "24-8",
+    "pf_juego": 113.5312,
+    "pc_juego": 103.25,
+    "margen": 10.2812
+   },
+   "local": {
+    "record": "14-2",
+    "pf_juego": 117.125,
+    "pc_juego": 104.25,
+    "margen": 12.875
+   },
+   "visita": {
+    "record": "10-6",
+    "pf_juego": 109.9375,
+    "pc_juego": 102.25,
+    "margen": 7.6875
+   },
+   "ultimos_10": {
+    "record": "10-0",
+    "pf_juego": 119.0,
+    "pc_juego": 103.9,
+    "margen": 15.1
+   },
+   "ultimo_juego": "2026-12-25"
+  },
+  {
    "equipo": "HOU",
-   "srs": 9.1615,
+   "srs": 9.1829,
    "temporada": {
     "record": "22-8",
     "pf_juego": 118.2333,
@@ -1108,42 +1716,13 @@
    "ultimo_juego": "2026-12-23"
   },
   {
-   "equipo": "BOS",
-   "srs": 8.4132,
-   "temporada": {
-    "record": "23-8",
-    "pf_juego": 112.9677,
-    "pc_juego": 103.8387,
-    "margen": 9.129
-   },
-   "local": {
-    "record": "13-2",
-    "pf_juego": 116.2,
-    "pc_juego": 105.5333,
-    "margen": 10.6667
-   },
-   "visita": {
-    "record": "10-6",
-    "pf_juego": 109.9375,
-    "pc_juego": 102.25,
-    "margen": 7.6875
-   },
-   "ultimos_10": {
-    "record": "10-0",
-    "pf_juego": 116.4,
-    "pc_juego": 105.3,
-    "margen": 11.1
-   },
-   "ultimo_juego": "2026-12-23"
-  },
-  {
    "equipo": "SAS",
-   "srs": 8.1569,
+   "srs": 8.0276,
    "temporada": {
-    "record": "26-7",
-    "pf_juego": 114.6061,
-    "pc_juego": 105.303,
-    "margen": 9.303
+    "record": "27-7",
+    "pf_juego": 113.9706,
+    "pc_juego": 104.8824,
+    "margen": 9.0882
    },
    "local": {
     "record": "12-4",
@@ -1152,33 +1731,33 @@
     "margen": 9.75
    },
    "visita": {
-    "record": "14-3",
-    "pf_juego": 114.7647,
-    "pc_juego": 105.8824,
-    "margen": 8.8824
+    "record": "15-3",
+    "pf_juego": 113.5556,
+    "pc_juego": 105.0556,
+    "margen": 8.5
    },
    "ultimos_10": {
     "record": "8-2",
-    "pf_juego": 108.4,
-    "pc_juego": 101.9,
-    "margen": 6.5
+    "pf_juego": 104.8,
+    "pc_juego": 98.8,
+    "margen": 6.0
    },
-   "ultimo_juego": "2026-12-23"
+   "ultimo_juego": "2026-12-25"
   },
   {
    "equipo": "MIN",
-   "srs": 5.9832,
+   "srs": 5.4649,
    "temporada": {
-    "record": "21-10",
-    "pf_juego": 115.5484,
-    "pc_juego": 108.4516,
-    "margen": 7.0968
+    "record": "21-11",
+    "pf_juego": 115.2812,
+    "pc_juego": 108.625,
+    "margen": 6.6562
    },
    "local": {
-    "record": "10-7",
-    "pf_juego": 114.2353,
-    "pc_juego": 107.6471,
-    "margen": 6.5882
+    "record": "10-8",
+    "pf_juego": 113.8333,
+    "pc_juego": 108.0,
+    "margen": 5.8333
    },
    "visita": {
     "record": "11-3",
@@ -1187,16 +1766,16 @@
     "margen": 7.7143
    },
    "ultimos_10": {
-    "record": "6-4",
-    "pf_juego": 114.9,
-    "pc_juego": 114.0,
-    "margen": 0.9
+    "record": "5-5",
+    "pf_juego": 114.3,
+    "pc_juego": 115.0,
+    "margen": -0.7
    },
-   "ultimo_juego": "2026-12-23"
+   "ultimo_juego": "2026-12-25"
   },
   {
    "equipo": "MEM",
-   "srs": 5.519,
+   "srs": 5.4104,
    "temporada": {
     "record": "21-11",
     "pf_juego": 115.5,
@@ -1224,37 +1803,8 @@
    "ultimo_juego": "2026-12-23"
   },
   {
-   "equipo": "LAL",
-   "srs": 3.9986,
-   "temporada": {
-    "record": "23-7",
-    "pf_juego": 117.1333,
-    "pc_juego": 112.4,
-    "margen": 4.7333
-   },
-   "local": {
-    "record": "10-4",
-    "pf_juego": 118.0714,
-    "pc_juego": 114.4286,
-    "margen": 3.6429
-   },
-   "visita": {
-    "record": "13-3",
-    "pf_juego": 116.3125,
-    "pc_juego": 110.625,
-    "margen": 5.6875
-   },
-   "ultimos_10": {
-    "record": "7-3",
-    "pf_juego": 116.6,
-    "pc_juego": 114.9,
-    "margen": 1.7
-   },
-   "ultimo_juego": "2026-12-23"
-  },
-  {
    "equipo": "POR",
-   "srs": 3.2768,
+   "srs": 3.2261,
    "temporada": {
     "record": "17-13",
     "pf_juego": 112.8667,
@@ -1283,7 +1833,7 @@
   },
   {
    "equipo": "ATL",
-   "srs": 3.1317,
+   "srs": 3.2209,
    "temporada": {
     "record": "18-11",
     "pf_juego": 114.2414,
@@ -1312,7 +1862,7 @@
   },
   {
    "equipo": "DET",
-   "srs": 3.0352,
+   "srs": 3.21,
    "temporada": {
     "record": "17-13",
     "pf_juego": 111.2667,
@@ -1340,8 +1890,37 @@
    "ultimo_juego": "2026-12-23"
   },
   {
+   "equipo": "LAL",
+   "srs": 2.98,
+   "temporada": {
+    "record": "23-8",
+    "pf_juego": 116.7097,
+    "pc_juego": 112.8387,
+    "margen": 3.871
+   },
+   "local": {
+    "record": "10-5",
+    "pf_juego": 117.1333,
+    "pc_juego": 115.2,
+    "margen": 1.9333
+   },
+   "visita": {
+    "record": "13-3",
+    "pf_juego": 116.3125,
+    "pc_juego": 110.625,
+    "margen": 5.6875
+   },
+   "ultimos_10": {
+    "record": "7-3",
+    "pf_juego": 116.5,
+    "pc_juego": 116.5,
+    "margen": 0.0
+   },
+   "ultimo_juego": "2026-12-25"
+  },
+  {
    "equipo": "DAL",
-   "srs": 2.9401,
+   "srs": 2.9691,
    "temporada": {
     "record": "18-11",
     "pf_juego": 114.3448,
@@ -1370,12 +1949,12 @@
   },
   {
    "equipo": "OKC",
-   "srs": 1.6807,
+   "srs": 1.9696,
    "temporada": {
-    "record": "16-14",
-    "pf_juego": 113.2333,
-    "pc_juego": 110.8333,
-    "margen": 2.4
+    "record": "17-14",
+    "pf_juego": 113.2581,
+    "pc_juego": 110.7097,
+    "margen": 2.5484
    },
    "local": {
     "record": "8-5",
@@ -1384,27 +1963,27 @@
     "margen": 5.0769
    },
    "visita": {
-    "record": "8-9",
-    "pf_juego": 112.7059,
-    "pc_juego": 112.3529,
-    "margen": 0.3529
+    "record": "9-9",
+    "pf_juego": 112.7778,
+    "pc_juego": 112.0556,
+    "margen": 0.7222
    },
    "ultimos_10": {
     "record": "6-4",
-    "pf_juego": 113.9,
-    "pc_juego": 110.9,
-    "margen": 3.0
+    "pf_juego": 114.4,
+    "pc_juego": 111.5,
+    "margen": 2.9
    },
-   "ultimo_juego": "2026-12-23"
+   "ultimo_juego": "2026-12-25"
   },
   {
    "equipo": "DEN",
-   "srs": 1.6474,
+   "srs": 1.8406,
    "temporada": {
-    "record": "16-12",
-    "pf_juego": 116.1071,
-    "pc_juego": 114.8571,
-    "margen": 1.25
+    "record": "17-12",
+    "pf_juego": 116.1034,
+    "pc_juego": 114.6207,
+    "margen": 1.4828
    },
    "local": {
     "record": "5-6",
@@ -1413,33 +1992,33 @@
     "margen": -2.0909
    },
    "visita": {
-    "record": "11-6",
-    "pf_juego": 116.3529,
-    "pc_juego": 112.9412,
-    "margen": 3.4118
+    "record": "12-6",
+    "pf_juego": 116.3333,
+    "pc_juego": 112.6667,
+    "margen": 3.6667
    },
    "ultimos_10": {
-    "record": "5-5",
-    "pf_juego": 117.0,
-    "pc_juego": 114.3,
-    "margen": 2.7
+    "record": "6-4",
+    "pf_juego": 118.7,
+    "pc_juego": 113.9,
+    "margen": 4.8
    },
-   "ultimo_juego": "2026-12-23"
+   "ultimo_juego": "2026-12-25"
   },
   {
    "equipo": "NYK",
-   "srs": 0.9009,
+   "srs": 1.0899,
    "temporada": {
-    "record": "15-15",
-    "pf_juego": 109.2,
-    "pc_juego": 107.2667,
-    "margen": 1.9333
+    "record": "15-16",
+    "pf_juego": 108.6129,
+    "pc_juego": 106.8065,
+    "margen": 1.8065
    },
    "local": {
-    "record": "7-7",
-    "pf_juego": 110.3571,
-    "pc_juego": 106.7857,
-    "margen": 3.5714
+    "record": "7-8",
+    "pf_juego": 109.0667,
+    "pc_juego": 105.8667,
+    "margen": 3.2
    },
    "visita": {
     "record": "8-8",
@@ -1449,15 +2028,15 @@
    },
    "ultimos_10": {
     "record": "3-7",
-    "pf_juego": 109.0,
-    "pc_juego": 112.1,
-    "margen": -3.1
+    "pf_juego": 106.4,
+    "pc_juego": 109.1,
+    "margen": -2.7
    },
-   "ultimo_juego": "2026-12-23"
+   "ultimo_juego": "2026-12-25"
   },
   {
    "equipo": "IND",
-   "srs": 0.7964,
+   "srs": 0.8221,
    "temporada": {
     "record": "13-17",
     "pf_juego": 113.7667,
@@ -1486,12 +2065,12 @@
   },
   {
    "equipo": "MIA",
-   "srs": 0.7293,
+   "srs": -0.439,
    "temporada": {
-    "record": "20-10",
-    "pf_juego": 118.5,
-    "pc_juego": 116.7667,
-    "margen": 1.7333
+    "record": "20-11",
+    "pf_juego": 117.4194,
+    "pc_juego": 117.2258,
+    "margen": 0.1935
    },
    "local": {
     "record": "13-4",
@@ -1500,33 +2079,33 @@
     "margen": 6.0
    },
    "visita": {
-    "record": "7-6",
-    "pf_juego": 113.7692,
-    "pc_juego": 117.6154,
-    "margen": -3.8462
+    "record": "7-7",
+    "pf_juego": 111.7143,
+    "pc_juego": 118.5714,
+    "margen": -6.8571
    },
    "ultimos_10": {
-    "record": "7-3",
-    "pf_juego": 118.3,
-    "pc_juego": 115.7,
-    "margen": 2.6
+    "record": "6-4",
+    "pf_juego": 114.3,
+    "pc_juego": 116.7,
+    "margen": -2.4
    },
-   "ultimo_juego": "2026-12-23"
+   "ultimo_juego": "2026-12-25"
   },
   {
    "equipo": "GSW",
-   "srs": -0.2714,
+   "srs": -0.6137,
    "temporada": {
-    "record": "15-15",
-    "pf_juego": 113.2333,
-    "pc_juego": 113.7333,
-    "margen": -0.5
+    "record": "15-16",
+    "pf_juego": 113.0645,
+    "pc_juego": 113.8065,
+    "margen": -0.7419
    },
    "local": {
-    "record": "10-3",
-    "pf_juego": 118.1538,
-    "pc_juego": 107.3846,
-    "margen": 10.7692
+    "record": "10-4",
+    "pf_juego": 117.4286,
+    "pc_juego": 108.0,
+    "margen": 9.4286
    },
    "visita": {
     "record": "5-12",
@@ -1536,15 +2115,15 @@
    },
    "ultimos_10": {
     "record": "4-6",
-    "pf_juego": 117.8,
-    "pc_juego": 117.8,
-    "margen": 0.0
+    "pf_juego": 117.6,
+    "pc_juego": 118.0,
+    "margen": -0.4
    },
-   "ultimo_juego": "2026-12-23"
+   "ultimo_juego": "2026-12-25"
   },
   {
    "equipo": "ORL",
-   "srs": -0.8245,
+   "srs": -0.6172,
    "temporada": {
     "record": "15-14",
     "pf_juego": 109.5862,
@@ -1572,8 +2151,37 @@
    "ultimo_juego": "2026-12-23"
   },
   {
+   "equipo": "PHI",
+   "srs": -0.7636,
+   "temporada": {
+    "record": "20-11",
+    "pf_juego": 110.7742,
+    "pc_juego": 112.0968,
+    "margen": -1.3226
+   },
+   "local": {
+    "record": "11-6",
+    "pf_juego": 111.1765,
+    "pc_juego": 112.2353,
+    "margen": -1.0588
+   },
+   "visita": {
+    "record": "9-5",
+    "pf_juego": 110.2857,
+    "pc_juego": 111.9286,
+    "margen": -1.6429
+   },
+   "ultimos_10": {
+    "record": "4-6",
+    "pf_juego": 104.4,
+    "pc_juego": 111.1,
+    "margen": -6.7
+   },
+   "ultimo_juego": "2026-12-25"
+  },
+  {
    "equipo": "TOR",
-   "srs": -0.9312,
+   "srs": -0.8463,
    "temporada": {
     "record": "12-18",
     "pf_juego": 111.3,
@@ -1602,7 +2210,7 @@
   },
   {
    "equipo": "PHX",
-   "srs": -1.0383,
+   "srs": -1.1259,
    "temporada": {
     "record": "15-15",
     "pf_juego": 112.0333,
@@ -1630,37 +2238,8 @@
    "ultimo_juego": "2026-12-23"
   },
   {
-   "equipo": "PHI",
-   "srs": -1.7431,
-   "temporada": {
-    "record": "19-11",
-    "pf_juego": 110.2667,
-    "pc_juego": 112.3667,
-    "margen": -2.1
-   },
-   "local": {
-    "record": "11-6",
-    "pf_juego": 111.1765,
-    "pc_juego": 112.2353,
-    "margen": -1.0588
-   },
-   "visita": {
-    "record": "8-5",
-    "pf_juego": 109.0769,
-    "pc_juego": 112.5385,
-    "margen": -3.4615
-   },
-   "ultimos_10": {
-    "record": "3-7",
-    "pf_juego": 101.1,
-    "pc_juego": 113.8,
-    "margen": -12.7
-   },
-   "ultimo_juego": "2026-12-23"
-  },
-  {
    "equipo": "CLE",
-   "srs": -1.8078,
+   "srs": -1.8018,
    "temporada": {
     "record": "14-17",
     "pf_juego": 115.3226,
@@ -1689,7 +2268,7 @@
   },
   {
    "equipo": "CHI",
-   "srs": -2.522,
+   "srs": -2.4528,
    "temporada": {
     "record": "13-17",
     "pf_juego": 115.8667,
@@ -1717,37 +2296,8 @@
    "ultimo_juego": "2026-12-23"
   },
   {
-   "equipo": "UTA",
-   "srs": -3.9151,
-   "temporada": {
-    "record": "8-23",
-    "pf_juego": 111.3548,
-    "pc_juego": 117.3226,
-    "margen": -5.9677
-   },
-   "local": {
-    "record": "3-12",
-    "pf_juego": 111.7333,
-    "pc_juego": 117.0,
-    "margen": -5.2667
-   },
-   "visita": {
-    "record": "5-11",
-    "pf_juego": 111.0,
-    "pc_juego": 117.625,
-    "margen": -6.625
-   },
-   "ultimos_10": {
-    "record": "4-6",
-    "pf_juego": 118.4,
-    "pc_juego": 122.0,
-    "margen": -3.6
-   },
-   "ultimo_juego": "2026-12-23"
-  },
-  {
    "equipo": "BKN",
-   "srs": -4.0576,
+   "srs": -3.8905,
    "temporada": {
     "record": "11-19",
     "pf_juego": 109.8333,
@@ -1775,8 +2325,37 @@
    "ultimo_juego": "2026-12-23"
   },
   {
+   "equipo": "UTA",
+   "srs": -4.1006,
+   "temporada": {
+    "record": "8-23",
+    "pf_juego": 111.3548,
+    "pc_juego": 117.3226,
+    "margen": -5.9677
+   },
+   "local": {
+    "record": "3-12",
+    "pf_juego": 111.7333,
+    "pc_juego": 117.0,
+    "margen": -5.2667
+   },
+   "visita": {
+    "record": "5-11",
+    "pf_juego": 111.0,
+    "pc_juego": 117.625,
+    "margen": -6.625
+   },
+   "ultimos_10": {
+    "record": "4-6",
+    "pf_juego": 118.4,
+    "pc_juego": 122.0,
+    "margen": -3.6
+   },
+   "ultimo_juego": "2026-12-23"
+  },
+  {
    "equipo": "CHA",
-   "srs": -4.5034,
+   "srs": -4.3603,
    "temporada": {
     "record": "11-18",
     "pf_juego": 104.7931,
@@ -1805,7 +2384,7 @@
   },
   {
    "equipo": "WAS",
-   "srs": -5.7002,
+   "srs": -5.5227,
    "temporada": {
     "record": "11-20",
     "pf_juego": 108.9032,
@@ -1834,7 +2413,7 @@
   },
   {
    "equipo": "LAC",
-   "srs": -6.2134,
+   "srs": -6.4496,
    "temporada": {
     "record": "6-23",
     "pf_juego": 108.3448,
@@ -1863,7 +2442,7 @@
   },
   {
    "equipo": "NOP",
-   "srs": -6.6445,
+   "srs": -6.7658,
    "temporada": {
     "record": "8-24",
     "pf_juego": 112.3438,
@@ -1892,7 +2471,7 @@
   },
   {
    "equipo": "MIL",
-   "srs": -8.7515,
+   "srs": -8.6873,
    "temporada": {
     "record": "5-27",
     "pf_juego": 109.1875,
@@ -1921,7 +2500,7 @@
   },
   {
    "equipo": "SAC",
-   "srs": -10.4467,
+   "srs": -10.6157,
    "temporada": {
     "record": "4-25",
     "pf_juego": 106.7931,
@@ -1949,5 +2528,5 @@
    "ultimo_juego": "2026-12-23"
   }
  ],
- "generado_utc": "2026-12-25T16:20:32Z"
+ "generado_utc": "2026-12-26T15:36:15Z"
 }
