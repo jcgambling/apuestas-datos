@@ -3,206 +3,206 @@
  "ligas": {
   "PL": {
    "nombre": "Premier League",
-   "partidos_jugados": 170,
-   "goles_local_prom": 1.5412,
-   "goles_visita_prom": 1.2529,
+   "partidos_jugados": 173,
+   "goles_local_prom": 1.5202,
+   "goles_visita_prom": 1.2659,
    "equipos": {
     "Arsenal FC": {
      "pj": 17,
-     "ataque_casa": 1.3329,
-     "defensa_casa": 0.8144,
-     "ataque_fuera": 0.9272,
-     "defensa_fuera": 0.7279,
+     "ataque_casa": 1.346,
+     "defensa_casa": 0.81,
+     "ataque_fuera": 0.9214,
+     "defensa_fuera": 0.733,
      "gf_juego": 1.7059,
      "gc_juego": 0.8824,
      "forma_ult5": "EEGGE"
     },
     "Coventry City FC": {
      "pj": 17,
-     "ataque_casa": 0.9597,
-     "defensa_casa": 1.4973,
-     "ataque_fuera": 0.6916,
-     "defensa_fuera": 1.2331,
+     "ataque_casa": 0.968,
+     "defensa_casa": 1.4856,
+     "ataque_fuera": 0.6884,
+     "defensa_fuera": 1.2448,
      "gf_juego": 1.0588,
      "gc_juego": 2.1765,
      "forma_ult5": "GPPEP"
     },
     "Hull City AFC": {
-     "pj": 17,
-     "ataque_casa": 0.9597,
-     "defensa_casa": 0.7562,
-     "ataque_fuera": 0.9986,
-     "defensa_fuera": 0.8837,
-     "gf_juego": 1.3529,
-     "gc_juego": 1.0,
-     "forma_ult5": "EGGPE"
+     "pj": 18,
+     "ataque_casa": 0.9034,
+     "defensa_casa": 0.9653,
+     "ataque_fuera": 0.9923,
+     "defensa_fuera": 0.8906,
+     "gf_juego": 1.2778,
+     "gc_juego": 1.2222,
+     "forma_ult5": "GGPEP"
     },
     "Manchester United FC": {
      "pj": 17,
-     "ataque_casa": 1.1333,
-     "defensa_casa": 1.3669,
-     "ataque_fuera": 0.8132,
-     "defensa_fuera": 1.2377,
+     "ataque_casa": 1.1436,
+     "defensa_casa": 1.3569,
+     "ataque_fuera": 0.8085,
+     "defensa_fuera": 1.2499,
      "gf_juego": 1.3529,
      "gc_juego": 2.0588,
      "forma_ult5": "PGPPG"
     },
     "Ipswich Town FC": {
      "pj": 17,
-     "ataque_casa": 0.7839,
-     "defensa_casa": 1.1213,
-     "ataque_fuera": 0.9272,
-     "defensa_fuera": 1.4231,
+     "ataque_casa": 0.7894,
+     "defensa_casa": 1.1138,
+     "ataque_fuera": 0.9214,
+     "defensa_fuera": 1.4378,
      "gf_juego": 1.0588,
      "gc_juego": 2.0588,
      "forma_ult5": "PPPPE"
     },
     "Sunderland AFC": {
      "pj": 17,
-     "ataque_casa": 0.6841,
-     "defensa_casa": 0.9986,
-     "ataque_fuera": 0.9272,
-     "defensa_fuera": 1.0523,
+     "ataque_casa": 0.6882,
+     "defensa_casa": 0.9923,
+     "ataque_fuera": 0.9214,
+     "defensa_fuera": 1.0619,
      "gf_juego": 0.9412,
      "gc_juego": 1.4706,
      "forma_ult5": "PGEEG"
     },
     "Nottingham Forest FC": {
      "pj": 17,
-     "ataque_casa": 0.7839,
-     "defensa_casa": 0.8144,
-     "ataque_fuera": 0.8702,
-     "defensa_fuera": 1.0987,
+     "ataque_casa": 0.7894,
+     "defensa_casa": 0.81,
+     "ataque_fuera": 0.865,
+     "defensa_fuera": 1.1089,
      "gf_juego": 1.0,
      "gc_juego": 1.3529,
      "forma_ult5": "EEEGP"
     },
     "Leeds United FC": {
-     "pj": 17,
-     "ataque_casa": 1.1333,
-     "defensa_casa": 0.6302,
-     "ataque_fuera": 0.7562,
-     "defensa_fuera": 0.8206,
-     "gf_juego": 1.2941,
-     "gc_juego": 0.8235,
-     "forma_ult5": "PGEGP"
+     "pj": 18,
+     "ataque_casa": 1.1436,
+     "defensa_casa": 0.6277,
+     "ataque_fuera": 0.9653,
+     "defensa_fuera": 0.7719,
+     "gf_juego": 1.5,
+     "gc_juego": 0.7778,
+     "forma_ult5": "GEGPG"
     },
     "Everton FC": {
-     "pj": 17,
-     "ataque_casa": 0.9336,
-     "defensa_casa": 0.9986,
-     "ataque_fuera": 0.7562,
-     "defensa_fuera": 1.0523,
-     "gf_juego": 1.0588,
-     "gc_juego": 1.4706,
-     "forma_ult5": "PEPPP"
+     "pj": 18,
+     "ataque_casa": 0.874,
+     "defensa_casa": 0.9214,
+     "ataque_fuera": 0.7521,
+     "defensa_fuera": 1.0619,
+     "gf_juego": 1.0,
+     "gc_juego": 1.3889,
+     "forma_ult5": "EPPPE"
     },
     "Crystal Palace FC": {
      "pj": 17,
-     "ataque_casa": 0.9836,
-     "defensa_casa": 1.4897,
-     "ataque_fuera": 0.9842,
-     "defensa_fuera": 1.3304,
+     "ataque_casa": 0.9918,
+     "defensa_casa": 1.4784,
+     "ataque_fuera": 0.9778,
+     "defensa_fuera": 1.3438,
      "gf_juego": 1.3529,
      "gc_juego": 2.2941,
      "forma_ult5": "PEGEE"
     },
     "Brentford FC": {
      "pj": 17,
-     "ataque_casa": 1.145,
-     "defensa_casa": 0.8702,
-     "ataque_fuera": 1.1213,
-     "defensa_fuera": 0.7839,
+     "ataque_casa": 1.1559,
+     "defensa_casa": 0.865,
+     "ataque_fuera": 1.1138,
+     "defensa_fuera": 0.7894,
      "gf_juego": 1.7059,
      "gc_juego": 1.0,
      "forma_ult5": "EEGPE"
     },
     "Tottenham Hotspur FC": {
-     "pj": 17,
-     "ataque_casa": 0.9133,
-     "defensa_casa": 0.8132,
-     "ataque_fuera": 0.753,
-     "defensa_fuera": 0.8338,
-     "gf_juego": 1.0588,
+     "pj": 18,
+     "ataque_casa": 0.9034,
+     "defensa_casa": 0.8073,
+     "ataque_fuera": 0.7492,
+     "defensa_fuera": 0.84,
+     "gf_juego": 1.0556,
      "gc_juego": 1.0,
-     "forma_ult5": "EEPPG"
+     "forma_ult5": "EPPGE"
     },
     "Manchester City FC": {
-     "pj": 17,
-     "ataque_casa": 1.2377,
-     "defensa_casa": 1.0412,
-     "ataque_fuera": 1.3055,
-     "defensa_fuera": 0.8837,
-     "gf_juego": 2.0,
-     "gc_juego": 1.2941,
-     "forma_ult5": "GEEGG"
+     "pj": 18,
+     "ataque_casa": 1.2499,
+     "defensa_casa": 1.0342,
+     "ataque_fuera": 1.2035,
+     "defensa_fuera": 0.827,
+     "gf_juego": 1.8889,
+     "gc_juego": 1.2222,
+     "forma_ult5": "EEGGE"
     },
     "AFC Bournemouth": {
      "pj": 17,
-     "ataque_casa": 0.8206,
-     "defensa_casa": 0.7562,
-     "ataque_fuera": 1.1213,
-     "defensa_fuera": 1.1832,
+     "ataque_casa": 0.827,
+     "defensa_casa": 0.7521,
+     "ataque_fuera": 1.1138,
+     "defensa_fuera": 1.1942,
      "gf_juego": 1.2941,
      "gc_juego": 1.3529,
      "forma_ult5": "EPPEP"
     },
     "Brighton & Hove Albion FC": {
-     "pj": 17,
-     "ataque_casa": 1.4328,
-     "defensa_casa": 0.5688,
-     "ataque_fuera": 1.2123,
-     "defensa_fuera": 0.7279,
-     "gf_juego": 2.1176,
-     "gc_juego": 0.6471,
-     "forma_ult5": "EEGGG"
+     "pj": 18,
+     "ataque_casa": 1.4472,
+     "defensa_casa": 0.5669,
+     "ataque_fuera": 1.176,
+     "defensa_fuera": 0.728,
+     "gf_juego": 2.0556,
+     "gc_juego": 0.6667,
+     "forma_ult5": "EGGGE"
     },
     "Aston Villa FC": {
      "pj": 17,
-     "ataque_casa": 0.9597,
-     "defensa_casa": 0.9842,
-     "ataque_fuera": 1.4897,
-     "defensa_fuera": 0.9836,
+     "ataque_casa": 0.968,
+     "defensa_casa": 0.9778,
+     "ataque_fuera": 1.4784,
+     "defensa_fuera": 0.9918,
      "gf_juego": 1.8235,
      "gc_juego": 1.3529,
      "forma_ult5": "GEGGG"
     },
     "Newcastle United FC": {
      "pj": 17,
-     "ataque_casa": 0.867,
-     "defensa_casa": 1.0983,
-     "ataque_fuera": 1.3055,
-     "defensa_fuera": 0.8837,
+     "ataque_casa": 0.874,
+     "defensa_casa": 1.0907,
+     "ataque_fuera": 1.2961,
+     "defensa_fuera": 0.8906,
      "gf_juego": 1.5294,
      "gc_juego": 1.3529,
      "forma_ult5": "GPGGP"
     },
     "Liverpool FC": {
      "pj": 17,
-     "ataque_casa": 0.9133,
-     "defensa_casa": 0.8132,
-     "ataque_fuera": 1.1213,
-     "defensa_fuera": 0.8338,
+     "ataque_casa": 0.921,
+     "defensa_casa": 0.8085,
+     "ataque_fuera": 1.1138,
+     "defensa_fuera": 0.84,
      "gf_juego": 1.4118,
      "gc_juego": 1.0,
      "forma_ult5": "GPEGE"
     },
     "Fulham FC": {
      "pj": 17,
-     "ataque_casa": 0.7839,
-     "defensa_casa": 1.3669,
-     "ataque_fuera": 0.7562,
-     "defensa_fuera": 0.867,
+     "ataque_casa": 0.7894,
+     "defensa_casa": 1.3569,
+     "ataque_fuera": 0.7521,
+     "defensa_fuera": 0.874,
      "gf_juego": 0.8824,
      "gc_juego": 1.5882,
      "forma_ult5": "EEPPP"
     },
     "Chelsea FC": {
      "pj": 17,
-     "ataque_casa": 1.2377,
-     "defensa_casa": 1.2123,
-     "ataque_fuera": 1.2441,
-     "defensa_fuera": 1.1333,
+     "ataque_casa": 1.2499,
+     "defensa_casa": 1.2035,
+     "ataque_fuera": 1.2353,
+     "defensa_fuera": 1.1436,
      "gf_juego": 1.9412,
      "gc_juego": 1.7647,
      "forma_ult5": "GGEPG"
@@ -1372,129 +1372,6 @@
  },
  "juegos": [
   {
-   "id": 560716,
-   "liga": "Premier League",
-   "jornada": 18,
-   "fase": "REGULAR_SEASON",
-   "hora_cdmx": "2026-12-29 13:30",
-   "local": "Hull City AFC",
-   "visita": "Leeds United FC",
-   "goles_esperados": {
-    "local": 1.2137,
-    "visita": 0.7165
-   },
-   "probabilidades_modelo": {
-    "local": 0.4797,
-    "empate": 0.3016,
-    "visita": 0.2187,
-    "over_2.5": 0.3044,
-    "under_2.5": 0.6956
-   },
-   "h2h_temporada": [],
-   "equipo_local": {
-    "pj": 17,
-    "ataque_casa": 0.9597,
-    "defensa_casa": 0.7562,
-    "ataque_fuera": 0.9986,
-    "defensa_fuera": 0.8837,
-    "gf_juego": 1.3529,
-    "gc_juego": 1.0,
-    "forma_ult5": "EGGPE"
-   },
-   "equipo_visita": {
-    "pj": 17,
-    "ataque_casa": 1.1333,
-    "defensa_casa": 0.6302,
-    "ataque_fuera": 0.7562,
-    "defensa_fuera": 0.8206,
-    "gf_juego": 1.2941,
-    "gc_juego": 0.8235,
-    "forma_ult5": "PGEGP"
-   }
-  },
-  {
-   "id": 560719,
-   "liga": "Premier League",
-   "jornada": 18,
-   "fase": "REGULAR_SEASON",
-   "hora_cdmx": "2026-12-29 13:30",
-   "local": "Tottenham Hotspur FC",
-   "visita": "Brighton & Hove Albion FC",
-   "goles_esperados": {
-    "local": 1.0246,
-    "visita": 1.2352
-   },
-   "probabilidades_modelo": {
-    "local": 0.3054,
-    "empate": 0.2846,
-    "visita": 0.41,
-    "over_2.5": 0.3933,
-    "under_2.5": 0.6067
-   },
-   "h2h_temporada": [],
-   "equipo_local": {
-    "pj": 17,
-    "ataque_casa": 0.9133,
-    "defensa_casa": 0.8132,
-    "ataque_fuera": 0.753,
-    "defensa_fuera": 0.8338,
-    "gf_juego": 1.0588,
-    "gc_juego": 1.0,
-    "forma_ult5": "EEPPG"
-   },
-   "equipo_visita": {
-    "pj": 17,
-    "ataque_casa": 1.4328,
-    "defensa_casa": 0.5688,
-    "ataque_fuera": 1.2123,
-    "defensa_fuera": 0.7279,
-    "gf_juego": 2.1176,
-    "gc_juego": 0.6471,
-    "forma_ult5": "EEGGG"
-   }
-  },
-  {
-   "id": 560720,
-   "liga": "Premier League",
-   "jornada": 18,
-   "fase": "REGULAR_SEASON",
-   "hora_cdmx": "2026-12-29 14:15",
-   "local": "Everton FC",
-   "visita": "Manchester City FC",
-   "goles_esperados": {
-    "local": 1.2716,
-    "visita": 1.6334
-   },
-   "probabilidades_modelo": {
-    "local": 0.2982,
-    "empate": 0.2431,
-    "visita": 0.4588,
-    "over_2.5": 0.5552,
-    "under_2.5": 0.4448
-   },
-   "h2h_temporada": [],
-   "equipo_local": {
-    "pj": 17,
-    "ataque_casa": 0.9336,
-    "defensa_casa": 0.9986,
-    "ataque_fuera": 0.7562,
-    "defensa_fuera": 1.0523,
-    "gf_juego": 1.0588,
-    "gc_juego": 1.4706,
-    "forma_ult5": "PEPPP"
-   },
-   "equipo_visita": {
-    "pj": 17,
-    "ataque_casa": 1.2377,
-    "defensa_casa": 1.0412,
-    "ataque_fuera": 1.3055,
-    "defensa_fuera": 0.8837,
-    "gf_juego": 2.0,
-    "gc_juego": 1.2941,
-    "forma_ult5": "GEEGG"
-   }
-  },
-  {
    "id": 560712,
    "liga": "Premier League",
    "jornada": 18,
@@ -1503,33 +1380,33 @@
    "local": "Fulham FC",
    "visita": "Arsenal FC",
    "goles_esperados": {
-    "local": 0.8794,
-    "visita": 1.588
+    "local": 0.8797,
+    "visita": 1.5826
    },
    "probabilidades_modelo": {
-    "local": 0.2081,
-    "empate": 0.2516,
-    "visita": 0.5404,
-    "over_2.5": 0.4478,
-    "under_2.5": 0.5522
+    "local": 0.2089,
+    "empate": 0.2522,
+    "visita": 0.5389,
+    "over_2.5": 0.4465,
+    "under_2.5": 0.5535
    },
    "h2h_temporada": [],
    "equipo_local": {
     "pj": 17,
-    "ataque_casa": 0.7839,
-    "defensa_casa": 1.3669,
-    "ataque_fuera": 0.7562,
-    "defensa_fuera": 0.867,
+    "ataque_casa": 0.7894,
+    "defensa_casa": 1.3569,
+    "ataque_fuera": 0.7521,
+    "defensa_fuera": 0.874,
     "gf_juego": 0.8824,
     "gc_juego": 1.5882,
     "forma_ult5": "EEPPP"
    },
    "equipo_visita": {
     "pj": 17,
-    "ataque_casa": 1.3329,
-    "defensa_casa": 0.8144,
-    "ataque_fuera": 0.9272,
-    "defensa_fuera": 0.7279,
+    "ataque_casa": 1.346,
+    "defensa_casa": 0.81,
+    "ataque_fuera": 0.9214,
+    "defensa_fuera": 0.733,
     "gf_juego": 1.7059,
     "gc_juego": 0.8824,
     "forma_ult5": "EEGGE"
@@ -1544,33 +1421,33 @@
    "local": "Coventry City FC",
    "visita": "Brentford FC",
    "goles_esperados": {
-    "local": 1.1594,
-    "visita": 2.1037
+    "local": 1.1616,
+    "visita": 2.0947
    },
    "probabilidades_modelo": {
-    "local": 0.2032,
-    "empate": 0.2065,
-    "visita": 0.5902,
-    "over_2.5": 0.6331,
-    "under_2.5": 0.3669
+    "local": 0.2048,
+    "empate": 0.2073,
+    "visita": 0.5879,
+    "over_2.5": 0.6317,
+    "under_2.5": 0.3683
    },
    "h2h_temporada": [],
    "equipo_local": {
     "pj": 17,
-    "ataque_casa": 0.9597,
-    "defensa_casa": 1.4973,
-    "ataque_fuera": 0.6916,
-    "defensa_fuera": 1.2331,
+    "ataque_casa": 0.968,
+    "defensa_casa": 1.4856,
+    "ataque_fuera": 0.6884,
+    "defensa_fuera": 1.2448,
     "gf_juego": 1.0588,
     "gc_juego": 2.1765,
     "forma_ult5": "GPPEP"
    },
    "equipo_visita": {
     "pj": 17,
-    "ataque_casa": 1.145,
-    "defensa_casa": 0.8702,
-    "ataque_fuera": 1.1213,
-    "defensa_fuera": 0.7839,
+    "ataque_casa": 1.1559,
+    "defensa_casa": 0.865,
+    "ataque_fuera": 1.1138,
+    "defensa_fuera": 0.7894,
     "gf_juego": 1.7059,
     "gc_juego": 1.0,
     "forma_ult5": "EEGPE"
@@ -1585,33 +1462,33 @@
    "local": "Newcastle United FC",
    "visita": "Nottingham Forest FC",
    "goles_esperados": {
-    "local": 1.468,
-    "visita": 1.1975
+    "local": 1.4734,
+    "visita": 1.1942
    },
    "probabilidades_modelo": {
-    "local": 0.4338,
-    "empate": 0.2573,
-    "visita": 0.3088,
-    "over_2.5": 0.4979,
-    "under_2.5": 0.5021
+    "local": 0.4359,
+    "empate": 0.257,
+    "visita": 0.307,
+    "over_2.5": 0.4984,
+    "under_2.5": 0.5016
    },
    "h2h_temporada": [],
    "equipo_local": {
     "pj": 17,
-    "ataque_casa": 0.867,
-    "defensa_casa": 1.0983,
-    "ataque_fuera": 1.3055,
-    "defensa_fuera": 0.8837,
+    "ataque_casa": 0.874,
+    "defensa_casa": 1.0907,
+    "ataque_fuera": 1.2961,
+    "defensa_fuera": 0.8906,
     "gf_juego": 1.5294,
     "gc_juego": 1.3529,
     "forma_ult5": "GPGGP"
    },
    "equipo_visita": {
     "pj": 17,
-    "ataque_casa": 0.7839,
-    "defensa_casa": 0.8144,
-    "ataque_fuera": 0.8702,
-    "defensa_fuera": 1.0987,
+    "ataque_casa": 0.7894,
+    "defensa_casa": 0.81,
+    "ataque_fuera": 0.865,
+    "defensa_fuera": 1.1089,
     "gf_juego": 1.0,
     "gc_juego": 1.3529,
     "forma_ult5": "EEEGP"
@@ -1626,33 +1503,33 @@
    "local": "Manchester United FC",
    "visita": "Sunderland AFC",
    "goles_esperados": {
-    "local": 1.838,
-    "visita": 1.588
+    "local": 1.8462,
+    "visita": 1.5826
    },
    "probabilidades_modelo": {
-    "local": 0.4398,
-    "empate": 0.2238,
-    "visita": 0.3365,
-    "over_2.5": 0.6653,
-    "under_2.5": 0.3347
+    "local": 0.4427,
+    "empate": 0.2235,
+    "visita": 0.3338,
+    "over_2.5": 0.6658,
+    "under_2.5": 0.3342
    },
    "h2h_temporada": [],
    "equipo_local": {
     "pj": 17,
-    "ataque_casa": 1.1333,
-    "defensa_casa": 1.3669,
-    "ataque_fuera": 0.8132,
-    "defensa_fuera": 1.2377,
+    "ataque_casa": 1.1436,
+    "defensa_casa": 1.3569,
+    "ataque_fuera": 0.8085,
+    "defensa_fuera": 1.2499,
     "gf_juego": 1.3529,
     "gc_juego": 2.0588,
     "forma_ult5": "PGPPG"
    },
    "equipo_visita": {
     "pj": 17,
-    "ataque_casa": 0.6841,
-    "defensa_casa": 0.9986,
-    "ataque_fuera": 0.9272,
-    "defensa_fuera": 1.0523,
+    "ataque_casa": 0.6882,
+    "defensa_casa": 0.9923,
+    "ataque_fuera": 0.9214,
+    "defensa_fuera": 1.0619,
     "gf_juego": 0.9412,
     "gc_juego": 1.4706,
     "forma_ult5": "PGEEG"
@@ -1667,33 +1544,33 @@
    "local": "Crystal Palace FC",
    "visita": "AFC Bournemouth",
    "goles_esperados": {
-    "local": 1.7935,
-    "visita": 2.093
+    "local": 1.8006,
+    "visita": 2.0845
    },
    "probabilidades_modelo": {
-    "local": 0.3375,
-    "empate": 0.2082,
-    "visita": 0.4543,
-    "over_2.5": 0.7448,
-    "under_2.5": 0.2552
+    "local": 0.3404,
+    "empate": 0.2085,
+    "visita": 0.4511,
+    "over_2.5": 0.7446,
+    "under_2.5": 0.2554
    },
    "h2h_temporada": [],
    "equipo_local": {
     "pj": 17,
-    "ataque_casa": 0.9836,
-    "defensa_casa": 1.4897,
-    "ataque_fuera": 0.9842,
-    "defensa_fuera": 1.3304,
+    "ataque_casa": 0.9918,
+    "defensa_casa": 1.4784,
+    "ataque_fuera": 0.9778,
+    "defensa_fuera": 1.3438,
     "gf_juego": 1.3529,
     "gc_juego": 2.2941,
     "forma_ult5": "PEGEE"
    },
    "equipo_visita": {
     "pj": 17,
-    "ataque_casa": 0.8206,
-    "defensa_casa": 0.7562,
-    "ataque_fuera": 1.1213,
-    "defensa_fuera": 1.1832,
+    "ataque_casa": 0.827,
+    "defensa_casa": 0.7521,
+    "ataque_fuera": 1.1138,
+    "defensa_fuera": 1.1942,
     "gf_juego": 1.2941,
     "gc_juego": 1.3529,
     "forma_ult5": "EPPEP"
@@ -1708,33 +1585,33 @@
    "local": "Aston Villa FC",
    "visita": "Liverpool FC",
    "goles_esperados": {
-    "local": 1.2332,
-    "visita": 1.3828
+    "local": 1.2361,
+    "visita": 1.3787
    },
    "probabilidades_modelo": {
-    "local": 0.334,
-    "empate": 0.2621,
-    "visita": 0.4039,
-    "over_2.5": 0.4856,
-    "under_2.5": 0.5144
+    "local": 0.3356,
+    "empate": 0.2622,
+    "visita": 0.4022,
+    "over_2.5": 0.4853,
+    "under_2.5": 0.5147
    },
    "h2h_temporada": [],
    "equipo_local": {
     "pj": 17,
-    "ataque_casa": 0.9597,
-    "defensa_casa": 0.9842,
-    "ataque_fuera": 1.4897,
-    "defensa_fuera": 0.9836,
+    "ataque_casa": 0.968,
+    "defensa_casa": 0.9778,
+    "ataque_fuera": 1.4784,
+    "defensa_fuera": 0.9918,
     "gf_juego": 1.8235,
     "gc_juego": 1.3529,
     "forma_ult5": "GEGGG"
    },
    "equipo_visita": {
     "pj": 17,
-    "ataque_casa": 0.9133,
-    "defensa_casa": 0.8132,
-    "ataque_fuera": 1.1213,
-    "defensa_fuera": 0.8338,
+    "ataque_casa": 0.921,
+    "defensa_casa": 0.8085,
+    "ataque_fuera": 1.1138,
+    "defensa_fuera": 0.84,
     "gf_juego": 1.4118,
     "gc_juego": 1.0,
     "forma_ult5": "GPEGE"
@@ -1749,39 +1626,572 @@
    "local": "Ipswich Town FC",
    "visita": "Chelsea FC",
    "goles_esperados": {
-    "local": 1.3692,
-    "visita": 1.748
+    "local": 1.3724,
+    "visita": 1.7418
    },
    "probabilidades_modelo": {
-    "local": 0.3019,
-    "empate": 0.2333,
-    "visita": 0.4648,
-    "over_2.5": 0.6025,
-    "under_2.5": 0.3975
+    "local": 0.3037,
+    "empate": 0.2337,
+    "visita": 0.4626,
+    "over_2.5": 0.6019,
+    "under_2.5": 0.3981
    },
    "h2h_temporada": [],
    "equipo_local": {
     "pj": 17,
-    "ataque_casa": 0.7839,
-    "defensa_casa": 1.1213,
-    "ataque_fuera": 0.9272,
-    "defensa_fuera": 1.4231,
+    "ataque_casa": 0.7894,
+    "defensa_casa": 1.1138,
+    "ataque_fuera": 0.9214,
+    "defensa_fuera": 1.4378,
     "gf_juego": 1.0588,
     "gc_juego": 2.0588,
     "forma_ult5": "PPPPE"
    },
    "equipo_visita": {
     "pj": 17,
-    "ataque_casa": 1.2377,
-    "defensa_casa": 1.2123,
-    "ataque_fuera": 1.2441,
-    "defensa_fuera": 1.1333,
+    "ataque_casa": 1.2499,
+    "defensa_casa": 1.2035,
+    "ataque_fuera": 1.2353,
+    "defensa_fuera": 1.1436,
     "gf_juego": 1.9412,
     "gc_juego": 1.7647,
     "forma_ult5": "GGEPG"
    }
+  },
+  {
+   "id": 560724,
+   "liga": "Premier League",
+   "jornada": 19,
+   "fase": "REGULAR_SEASON",
+   "hora_cdmx": "2027-01-01 14:00",
+   "local": "Leeds United FC",
+   "visita": "Everton FC",
+   "goles_esperados": {
+    "local": 1.8462,
+    "visita": 0.5976
+   },
+   "probabilidades_modelo": {
+    "local": 0.6744,
+    "empate": 0.2125,
+    "visita": 0.113,
+    "over_2.5": 0.4417,
+    "under_2.5": 0.5583
+   },
+   "h2h_temporada": [],
+   "equipo_local": {
+    "pj": 18,
+    "ataque_casa": 1.1436,
+    "defensa_casa": 0.6277,
+    "ataque_fuera": 0.9653,
+    "defensa_fuera": 0.7719,
+    "gf_juego": 1.5,
+    "gc_juego": 0.7778,
+    "forma_ult5": "GEGPG"
+   },
+   "equipo_visita": {
+    "pj": 18,
+    "ataque_casa": 0.874,
+    "defensa_casa": 0.9214,
+    "ataque_fuera": 0.7521,
+    "defensa_fuera": 1.0619,
+    "gf_juego": 1.0,
+    "gc_juego": 1.3889,
+    "forma_ult5": "EPPPE"
+   }
+  },
+  {
+   "id": 558473,
+   "liga": "Serie A",
+   "jornada": 17,
+   "fase": "REGULAR_SEASON",
+   "hora_cdmx": "2027-01-02 05:30",
+   "local": "Cagliari Calcio",
+   "visita": "Genoa CFC",
+   "goles_esperados": {
+    "local": 1.0071,
+    "visita": 0.7187
+   },
+   "probabilidades_modelo": {
+    "local": 0.4137,
+    "empate": 0.3322,
+    "visita": 0.2541,
+    "over_2.5": 0.2496,
+    "under_2.5": 0.7504
+   },
+   "h2h_temporada": [],
+   "equipo_local": {
+    "pj": 16,
+    "ataque_casa": 0.567,
+    "defensa_casa": 0.704,
+    "ataque_fuera": 0.7512,
+    "defensa_fuera": 1.0875,
+    "gf_juego": 0.6875,
+    "gc_juego": 1.375,
+    "forma_ult5": "PPPEP"
+   },
+   "equipo_visita": {
+    "pj": 16,
+    "ataque_casa": 0.7868,
+    "defensa_casa": 1.0468,
+    "ataque_fuera": 0.704,
+    "defensa_fuera": 1.0683,
+    "gf_juego": 0.9375,
+    "gc_juego": 1.6875,
+    "forma_ult5": "GPEPP"
+   }
+  },
+  {
+   "id": 560730,
+   "liga": "Premier League",
+   "jornada": 19,
+   "fase": "REGULAR_SEASON",
+   "hora_cdmx": "2027-01-02 06:30",
+   "local": "Brighton & Hove Albion FC",
+   "visita": "Manchester United FC",
+   "goles_esperados": {
+    "local": 2.7498,
+    "visita": 0.5803
+   },
+   "probabilidades_modelo": {
+    "local": 0.8255,
+    "empate": 0.1202,
+    "visita": 0.0543,
+    "over_2.5": 0.6465,
+    "under_2.5": 0.3535
+   },
+   "h2h_temporada": [],
+   "equipo_local": {
+    "pj": 18,
+    "ataque_casa": 1.4472,
+    "defensa_casa": 0.5669,
+    "ataque_fuera": 1.176,
+    "defensa_fuera": 0.728,
+    "gf_juego": 2.0556,
+    "gc_juego": 0.6667,
+    "forma_ult5": "EGGGE"
+   },
+   "equipo_visita": {
+    "pj": 17,
+    "ataque_casa": 1.1436,
+    "defensa_casa": 1.3569,
+    "ataque_fuera": 0.8085,
+    "defensa_fuera": 1.2499,
+    "gf_juego": 1.3529,
+    "gc_juego": 2.0588,
+    "forma_ult5": "PGPPG"
+   }
+  },
+  {
+   "id": 564807,
+   "liga": "LaLiga",
+   "jornada": 18,
+   "fase": "REGULAR_SEASON",
+   "hora_cdmx": "2027-01-02 07:00",
+   "local": "Rayo Vallecano de Madrid",
+   "visita": "Club Atlético de Madrid",
+   "goles_esperados": {
+    "local": 1.1106,
+    "visita": 2.0965
+   },
+   "probabilidades_modelo": {
+    "local": 0.194,
+    "empate": 0.206,
+    "visita": 0.5999,
+    "over_2.5": 0.6216,
+    "under_2.5": 0.3784
+   },
+   "h2h_temporada": [],
+   "equipo_local": {
+    "pj": 17,
+    "ataque_casa": 0.9736,
+    "defensa_casa": 1.1595,
+    "ataque_fuera": 0.7626,
+    "defensa_fuera": 1.1434,
+    "gf_juego": 1.2353,
+    "gc_juego": 1.8824,
+    "forma_ult5": "GGPPG"
+   },
+   "equipo_visita": {
+    "pj": 18,
+    "ataque_casa": 1.2856,
+    "defensa_casa": 1.0867,
+    "ataque_fuera": 1.2694,
+    "defensa_fuera": 0.7032,
+    "gf_juego": 2.1667,
+    "gc_juego": 1.2222,
+    "forma_ult5": "GPPEG"
+   }
+  },
+  {
+   "id": 558474,
+   "liga": "Serie A",
+   "jornada": 17,
+   "fase": "REGULAR_SEASON",
+   "hora_cdmx": "2027-01-02 08:00",
+   "local": "Torino FC",
+   "visita": "Venezia FC",
+   "goles_esperados": {
+    "local": 1.5755,
+    "visita": 0.9176
+   },
+   "probabilidades_modelo": {
+    "local": 0.5276,
+    "empate": 0.2529,
+    "visita": 0.2195,
+    "over_2.5": 0.4544,
+    "under_2.5": 0.5456
+   },
+   "h2h_temporada": [],
+   "equipo_local": {
+    "pj": 16,
+    "ataque_casa": 0.8473,
+    "defensa_casa": 1.0743,
+    "ataque_fuera": 1.0212,
+    "defensa_fuera": 0.9398,
+    "gf_juego": 1.375,
+    "gc_juego": 1.5625,
+    "forma_ult5": "PPEEG"
+   },
+   "equipo_visita": {
+    "pj": 16,
+    "ataque_casa": 0.7009,
+    "defensa_casa": 1.0468,
+    "ataque_fuera": 0.5891,
+    "defensa_fuera": 1.1184,
+    "gf_juego": 0.6875,
+    "gc_juego": 1.75,
+    "forma_ult5": "PEGEP"
+   }
+  },
+  {
+   "id": 558478,
+   "liga": "Serie A",
+   "jornada": 17,
+   "fase": "REGULAR_SEASON",
+   "hora_cdmx": "2027-01-02 08:00",
+   "local": "ACF Fiorentina",
+   "visita": "SS Lazio",
+   "goles_esperados": {
+    "local": 1.0525,
+    "visita": 2.9935
+   },
+   "probabilidades_modelo": {
+    "local": 0.1013,
+    "empate": 0.1347,
+    "visita": 0.764,
+    "over_2.5": 0.7685,
+    "under_2.5": 0.2315
+   },
+   "h2h_temporada": [],
+   "equipo_local": {
+    "pj": 16,
+    "ataque_casa": 0.8936,
+    "defensa_casa": 1.2865,
+    "ataque_fuera": 0.9151,
+    "defensa_fuera": 1.1712,
+    "gf_juego": 1.3125,
+    "gc_juego": 2.125,
+    "forma_ult5": "PPGPP"
+   },
+   "equipo_visita": {
+    "pj": 16,
+    "ataque_casa": 1.1712,
+    "defensa_casa": 0.809,
+    "ataque_fuera": 1.6048,
+    "defensa_fuera": 0.7085,
+    "gf_juego": 2.5,
+    "gc_juego": 0.9375,
+    "forma_ult5": "GGEGG"
+   }
+  },
+  {
+   "id": 560723,
+   "liga": "Premier League",
+   "jornada": 19,
+   "fase": "REGULAR_SEASON",
+   "hora_cdmx": "2027-01-02 09:00",
+   "local": "Brentford FC",
+   "visita": "Crystal Palace FC",
+   "goles_esperados": {
+    "local": 2.3614,
+    "visita": 1.0707
+   },
+   "probabilidades_modelo": {
+    "local": 0.6605,
+    "empate": 0.1827,
+    "visita": 0.1568,
+    "over_2.5": 0.6664,
+    "under_2.5": 0.3336
+   },
+   "h2h_temporada": [],
+   "equipo_local": {
+    "pj": 17,
+    "ataque_casa": 1.1559,
+    "defensa_casa": 0.865,
+    "ataque_fuera": 1.1138,
+    "defensa_fuera": 0.7894,
+    "gf_juego": 1.7059,
+    "gc_juego": 1.0,
+    "forma_ult5": "EEGPE"
+   },
+   "equipo_visita": {
+    "pj": 17,
+    "ataque_casa": 0.9918,
+    "defensa_casa": 1.4784,
+    "ataque_fuera": 0.9778,
+    "defensa_fuera": 1.3438,
+    "gf_juego": 1.3529,
+    "gc_juego": 2.2941,
+    "forma_ult5": "PEGEE"
+   }
+  },
+  {
+   "id": 560725,
+   "liga": "Premier League",
+   "jornada": 19,
+   "fase": "REGULAR_SEASON",
+   "hora_cdmx": "2027-01-02 09:00",
+   "local": "Arsenal FC",
+   "visita": "Ipswich Town FC",
+   "goles_esperados": {
+    "local": 2.9421,
+    "visita": 0.9447
+   },
+   "probabilidades_modelo": {
+    "local": 0.778,
+    "empate": 0.1318,
+    "visita": 0.0903,
+    "over_2.5": 0.7448,
+    "under_2.5": 0.2552
+   },
+   "h2h_temporada": [],
+   "equipo_local": {
+    "pj": 17,
+    "ataque_casa": 1.346,
+    "defensa_casa": 0.81,
+    "ataque_fuera": 0.9214,
+    "defensa_fuera": 0.733,
+    "gf_juego": 1.7059,
+    "gc_juego": 0.8824,
+    "forma_ult5": "EEGGE"
+   },
+   "equipo_visita": {
+    "pj": 17,
+    "ataque_casa": 0.7894,
+    "defensa_casa": 1.1138,
+    "ataque_fuera": 0.9214,
+    "defensa_fuera": 1.4378,
+    "gf_juego": 1.0588,
+    "gc_juego": 2.0588,
+    "forma_ult5": "PPPPE"
+   }
+  },
+  {
+   "id": 560726,
+   "liga": "Premier League",
+   "jornada": 19,
+   "fase": "REGULAR_SEASON",
+   "hora_cdmx": "2027-01-02 09:00",
+   "local": "Sunderland AFC",
+   "visita": "Hull City AFC",
+   "goles_esperados": {
+    "local": 0.9318,
+    "visita": 1.2464
+   },
+   "probabilidades_modelo": {
+    "local": 0.2767,
+    "empate": 0.2883,
+    "visita": 0.435,
+    "over_2.5": 0.3714,
+    "under_2.5": 0.6286
+   },
+   "h2h_temporada": [],
+   "equipo_local": {
+    "pj": 17,
+    "ataque_casa": 0.6882,
+    "defensa_casa": 0.9923,
+    "ataque_fuera": 0.9214,
+    "defensa_fuera": 1.0619,
+    "gf_juego": 0.9412,
+    "gc_juego": 1.4706,
+    "forma_ult5": "PGEEG"
+   },
+   "equipo_visita": {
+    "pj": 18,
+    "ataque_casa": 0.9034,
+    "defensa_casa": 0.9653,
+    "ataque_fuera": 0.9923,
+    "defensa_fuera": 0.8906,
+    "gf_juego": 1.2778,
+    "gc_juego": 1.2222,
+    "forma_ult5": "GGPEP"
+   }
+  },
+  {
+   "id": 560727,
+   "liga": "Premier League",
+   "jornada": 19,
+   "fase": "REGULAR_SEASON",
+   "hora_cdmx": "2027-01-02 09:00",
+   "local": "Liverpool FC",
+   "visita": "Coventry City FC",
+   "goles_esperados": {
+    "local": 1.7428,
+    "visita": 0.7046
+   },
+   "probabilidades_modelo": {
+    "local": 0.6231,
+    "empate": 0.2302,
+    "visita": 0.1467,
+    "over_2.5": 0.4426,
+    "under_2.5": 0.5574
+   },
+   "h2h_temporada": [],
+   "equipo_local": {
+    "pj": 17,
+    "ataque_casa": 0.921,
+    "defensa_casa": 0.8085,
+    "ataque_fuera": 1.1138,
+    "defensa_fuera": 0.84,
+    "gf_juego": 1.4118,
+    "gc_juego": 1.0,
+    "forma_ult5": "GPEGE"
+   },
+   "equipo_visita": {
+    "pj": 17,
+    "ataque_casa": 0.968,
+    "defensa_casa": 1.4856,
+    "ataque_fuera": 0.6884,
+    "defensa_fuera": 1.2448,
+    "gf_juego": 1.0588,
+    "gc_juego": 2.1765,
+    "forma_ult5": "GPPEP"
+   }
+  },
+  {
+   "id": 560729,
+   "liga": "Premier League",
+   "jornada": 19,
+   "fase": "REGULAR_SEASON",
+   "hora_cdmx": "2027-01-02 09:00",
+   "local": "Nottingham Forest FC",
+   "visita": "Fulham FC",
+   "goles_esperados": {
+    "local": 1.0489,
+    "visita": 0.7712
+   },
+   "probabilidades_modelo": {
+    "local": 0.4142,
+    "empate": 0.3221,
+    "visita": 0.2637,
+    "over_2.5": 0.2748,
+    "under_2.5": 0.7252
+   },
+   "h2h_temporada": [],
+   "equipo_local": {
+    "pj": 17,
+    "ataque_casa": 0.7894,
+    "defensa_casa": 0.81,
+    "ataque_fuera": 0.865,
+    "defensa_fuera": 1.1089,
+    "gf_juego": 1.0,
+    "gc_juego": 1.3529,
+    "forma_ult5": "EEEGP"
+   },
+   "equipo_visita": {
+    "pj": 17,
+    "ataque_casa": 0.7894,
+    "defensa_casa": 1.3569,
+    "ataque_fuera": 0.7521,
+    "defensa_fuera": 0.874,
+    "gf_juego": 0.8824,
+    "gc_juego": 1.5882,
+    "forma_ult5": "EEPPP"
+   }
+  },
+  {
+   "id": 564800,
+   "liga": "LaLiga",
+   "jornada": 18,
+   "fase": "REGULAR_SEASON",
+   "hora_cdmx": "2027-01-02 09:15",
+   "local": "Levante UD",
+   "visita": "Valencia CF",
+   "goles_esperados": {
+    "local": 1.5345,
+    "visita": 1.9665
+   },
+   "probabilidades_modelo": {
+    "local": 0.3031,
+    "empate": 0.2178,
+    "visita": 0.4791,
+    "over_2.5": 0.6793,
+    "under_2.5": 0.3207
+   },
+   "h2h_temporada": [],
+   "equipo_local": {
+    "pj": 17,
+    "ataque_casa": 1.2382,
+    "defensa_casa": 1.4107,
+    "ataque_fuera": 0.5577,
+    "defensa_fuera": 0.8856,
+    "gf_juego": 1.2941,
+    "gc_juego": 1.8235,
+    "forma_ult5": "EPPEP"
+   },
+   "equipo_visita": {
+    "pj": 17,
+    "ataque_casa": 0.5333,
+    "defensa_casa": 1.2096,
+    "ataque_fuera": 0.9786,
+    "defensa_fuera": 0.764,
+    "gf_juego": 0.8824,
+    "gc_juego": 1.4706,
+    "forma_ult5": "GEGEP"
+   }
+  },
+  {
+   "id": 559587,
+   "liga": "Ligue 1",
+   "jornada": 15,
+   "fase": "REGULAR_SEASON",
+   "hora_cdmx": "2027-01-02 10:00",
+   "local": "Stade Brestois 29",
+   "visita": "Olympique de Marseille",
+   "goles_esperados": {
+    "local": 1.2374,
+    "visita": 1.3999
+   },
+   "probabilidades_modelo": {
+    "local": 0.3319,
+    "empate": 0.2607,
+    "visita": 0.4074,
+    "over_2.5": 0.4909,
+    "under_2.5": 0.5091
+   },
+   "h2h_temporada": [],
+   "equipo_local": {
+    "pj": 14,
+    "ataque_casa": 0.9942,
+    "defensa_casa": 0.8542,
+    "ataque_fuera": 1.1667,
+    "defensa_fuera": 0.9417,
+    "gf_juego": 1.6429,
+    "gc_juego": 1.2143,
+    "forma_ult5": "GGGPP"
+   },
+   "equipo_visita": {
+    "pj": 14,
+    "ataque_casa": 1.2567,
+    "defensa_casa": 1.1042,
+    "ataque_fuera": 1.2292,
+    "defensa_fuera": 0.7842,
+    "gf_juego": 2.0714,
+    "gc_juego": 1.2857,
+    "forma_ult5": "GPGGG"
+   }
   }
  ],
  "nota": "Modelo Poisson con fuerza de ataque/defensa casa-fuera suavizada. Sin ajustar por lesiones, rotaciones ni Champions entre semana (eso lo hace el Analista).",
- "generado_utc": "2026-12-29T17:02:12Z"
+ "generado_utc": "2026-12-30T16:54:45Z"
 }

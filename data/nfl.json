@@ -18,7 +18,7 @@
    "estadio": "Paycor Stadium",
    "divisional": true,
    "linea_referencia_nflverse": {
-    "margen_local": 8.5,
+    "margen_local": 10.5,
     "total": 51.5,
     "nota": "margen_local positivo = local favorito por esos puntos"
    },
@@ -192,7 +192,7 @@
    "estadio": "Bank of America Stadium",
    "divisional": false,
    "linea_referencia_nflverse": {
-    "margen_local": -3.0,
+    "margen_local": -3.5,
     "total": 45.5,
     "nota": "margen_local positivo = local favorito por esos puntos"
    },
@@ -446,7 +446,7 @@
    "divisional": false,
    "linea_referencia_nflverse": {
     "margen_local": 6.5,
-    "total": 45.5,
+    "total": 43.5,
     "nota": "margen_local positivo = local favorito por esos puntos"
    },
    "h2h": [
@@ -527,7 +527,7 @@
    "estadio": "SoFi Stadium",
    "divisional": true,
    "linea_referencia_nflverse": {
-    "margen_local": -7.0,
+    "margen_local": -7.5,
     "total": 43.5,
     "nota": "margen_local positivo = local favorito por esos puntos"
    },
@@ -614,7 +614,7 @@
    "estadio": "Hard Rock Stadium",
    "divisional": true,
    "linea_referencia_nflverse": {
-    "margen_local": -17.5,
+    "margen_local": -16.5,
     "total": 43.5,
     "nota": "margen_local positivo = local favorito por esos puntos"
    },
@@ -701,7 +701,7 @@
    "estadio": "Gillette Stadium",
    "divisional": false,
    "linea_referencia_nflverse": {
-    "margen_local": -3.0,
+    "margen_local": -2.5,
     "total": 38.5,
     "nota": "margen_local positivo = local favorito por esos puntos"
    },
@@ -950,7 +950,7 @@
    "estadio": "Nissan Stadium",
    "divisional": false,
    "linea_referencia_nflverse": {
-    "margen_local": -1.5,
+    "margen_local": -2.5,
     "total": 37.5,
     "nota": "margen_local positivo = local favorito por esos puntos"
    },
@@ -1114,8 +1114,8 @@
    "estadio": "Soldier Field",
    "divisional": true,
    "linea_referencia_nflverse": {
-    "margen_local": 4.5,
-    "total": 50.5,
+    "margen_local": 5.5,
+    "total": 49.5,
     "nota": "margen_local positivo = local favorito por esos puntos"
    },
    "h2h": [
@@ -1201,7 +1201,7 @@
    "estadio": "Levi's Stadium",
    "divisional": false,
    "linea_referencia_nflverse": {
-    "margen_local": 17.5,
+    "margen_local": 16.5,
     "total": 40.5,
     "nota": "margen_local positivo = local favorito por esos puntos"
    },
@@ -1286,7 +1286,7 @@
    "divisional": false,
    "linea_referencia_nflverse": {
     "margen_local": 3.5,
-    "total": 42.5,
+    "total": 41.5,
     "nota": "margen_local positivo = local favorito por esos puntos"
    },
    "h2h": [
@@ -2316,5 +2316,5 @@
    "margen_u4": -13.75
   }
  ],
- "generado_utc": "2026-12-29T16:58:44Z"
+ "generado_utc": "2026-12-30T16:51:20Z"
 }
