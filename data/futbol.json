@@ -2723,8 +2723,213 @@
     "gc_juego": 1.125,
     "forma_ult5": "GEPEE"
    }
+  },
+  {
+   "id": 564801,
+   "liga": "LaLiga",
+   "jornada": 18,
+   "fase": "REGULAR_SEASON",
+   "hora_cdmx": "2027-01-03 11:30",
+   "local": "Real Racing Club de Santander",
+   "visita": "Athletic Club",
+   "goles_esperados": {
+    "local": 1.5268,
+    "visita": 1.9411
+   },
+   "probabilidades_modelo": {
+    "local": 0.3055,
+    "empate": 0.2193,
+    "visita": 0.4751,
+    "over_2.5": 0.6732,
+    "under_2.5": 0.3268
+   },
+   "h2h_temporada": [],
+   "equipo_local": {
+    "pj": 17,
+    "ataque_casa": 1.0959,
+    "defensa_casa": 1.1947,
+    "ataque_fuera": 0.8586,
+    "defensa_fuera": 1.458,
+    "gf_juego": 1.4706,
+    "gc_juego": 2.3529,
+    "forma_ult5": "GGPEP"
+   },
+   "equipo_visita": {
+    "pj": 17,
+    "ataque_casa": 0.9736,
+    "defensa_casa": 0.7583,
+    "ataque_fuera": 1.1407,
+    "defensa_fuera": 0.8588,
+    "gf_juego": 1.6471,
+    "gc_juego": 1.0588,
+    "forma_ult5": "GEGEG"
+   }
+  },
+  {
+   "id": 564802,
+   "liga": "LaLiga",
+   "jornada": 18,
+   "fase": "REGULAR_SEASON",
+   "hora_cdmx": "2027-01-03 11:30",
+   "local": "Málaga CF",
+   "visita": "Elche CF",
+   "goles_esperados": {
+    "local": 1.1076,
+    "visita": 2.0357
+   },
+   "probabilidades_modelo": {
+    "local": 0.201,
+    "empate": 0.2111,
+    "visita": 0.588,
+    "over_2.5": 0.6081,
+    "under_2.5": 0.3919
+   },
+   "h2h_temporada": [],
+   "equipo_local": {
+    "pj": 17,
+    "ataque_casa": 0.8114,
+    "defensa_casa": 1.5727,
+    "ataque_fuera": 0.658,
+    "defensa_fuera": 1.2819,
+    "gf_juego": 0.8824,
+    "gc_juego": 2.5294,
+    "forma_ult5": "PPPPP"
+   },
+   "equipo_visita": {
+    "pj": 17,
+    "ataque_casa": 0.6691,
+    "defensa_casa": 1.3027,
+    "ataque_fuera": 0.9087,
+    "defensa_fuera": 0.8415,
+    "gf_juego": 1.0,
+    "gc_juego": 1.6471,
+    "forma_ult5": "EPPEP"
+   }
+  },
+  {
+   "id": 558477,
+   "liga": "Serie A",
+   "jornada": 17,
+   "fase": "REGULAR_SEASON",
+   "hora_cdmx": "2027-01-03 13:45",
+   "local": "Bologna FC 1909",
+   "visita": "Juventus FC",
+   "goles_esperados": {
+    "local": 1.2147,
+    "visita": 1.3111
+   },
+   "probabilidades_modelo": {
+    "local": 0.3431,
+    "empate": 0.268,
+    "visita": 0.3888,
+    "over_2.5": 0.4628,
+    "under_2.5": 0.5372
+   },
+   "h2h_temporada": [],
+   "equipo_local": {
+    "pj": 16,
+    "ataque_casa": 0.8177,
+    "defensa_casa": 0.9339,
+    "ataque_fuera": 1.0468,
+    "defensa_fuera": 0.7438,
+    "gf_juego": 1.375,
+    "gc_juego": 1.125,
+    "forma_ult5": "EEGPG"
+   },
+   "equipo_visita": {
+    "pj": 16,
+    "ataque_casa": 1.1249,
+    "defensa_casa": 0.7029,
+    "ataque_fuera": 0.9682,
+    "defensa_fuera": 0.8936,
+    "gf_juego": 1.6875,
+    "gc_juego": 1.0625,
+    "forma_ult5": "GPGPG"
+   }
+  },
+  {
+   "id": 559585,
+   "liga": "Ligue 1",
+   "jornada": 15,
+   "fase": "REGULAR_SEASON",
+   "hora_cdmx": "2027-01-03 13:45",
+   "local": "Racing Club de Lens",
+   "visita": "Paris Saint-Germain FC",
+   "goles_esperados": {
+    "local": 1.2952,
+    "visita": 2.0085
+   },
+   "probabilidades_modelo": {
+    "local": 0.2447,
+    "empate": 0.2157,
+    "visita": 0.5396,
+    "over_2.5": 0.6413,
+    "under_2.5": 0.3587
+   },
+   "h2h_temporada": [],
+   "equipo_local": {
+    "pj": 14,
+    "ataque_casa": 0.9942,
+    "defensa_casa": 0.9792,
+    "ataque_fuera": 1.2917,
+    "defensa_fuera": 0.9942,
+    "gf_juego": 1.7857,
+    "gc_juego": 1.4286,
+    "forma_ult5": "PEGPG"
+   },
+   "equipo_visita": {
+    "pj": 14,
+    "ataque_casa": 1.0845,
+    "defensa_casa": 0.6591,
+    "ataque_fuera": 1.5385,
+    "defensa_fuera": 0.8208,
+    "gf_juego": 2.2143,
+    "gc_juego": 0.8571,
+    "forma_ult5": "GGGGG"
+   }
+  },
+  {
+   "id": 564804,
+   "liga": "LaLiga",
+   "jornada": 18,
+   "fase": "REGULAR_SEASON",
+   "hora_cdmx": "2027-01-03 14:00",
+   "local": "RC Celta de Vigo",
+   "visita": "RC Deportivo La Coruña",
+   "goles_esperados": {
+    "local": 1.2337,
+    "visita": 1.1308
+   },
+   "probabilidades_modelo": {
+    "local": 0.3858,
+    "empate": 0.2786,
+    "visita": 0.3356,
+    "over_2.5": 0.421,
+    "under_2.5": 0.579
+   },
+   "h2h_temporada": [],
+   "equipo_local": {
+    "pj": 17,
+    "ataque_casa": 0.7975,
+    "defensa_casa": 0.8586,
+    "ataque_fuera": 0.6006,
+    "defensa_fuera": 0.9063,
+    "gf_juego": 0.8235,
+    "gc_juego": 1.2353,
+    "forma_ult5": "PPPEP"
+   },
+   "equipo_visita": {
+    "pj": 17,
+    "ataque_casa": 0.7975,
+    "defensa_casa": 1.1093,
+    "ataque_fuera": 0.9246,
+    "defensa_fuera": 0.9537,
+    "gf_juego": 1.1765,
+    "gc_juego": 1.5882,
+    "forma_ult5": "PPGEP"
+   }
   }
  ],
  "nota": "Modelo Poisson con fuerza de ataque/defensa casa-fuera suavizada. Sin ajustar por lesiones, rotaciones ni Champions entre semana (eso lo hace el Analista).",
- "generado_utc": "2026-12-31T17:03:21Z"
+ "generado_utc": "2027-01-01T17:12:51Z"
 }
